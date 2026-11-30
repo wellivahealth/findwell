@@ -237,7 +237,7 @@
     "categories": [
       "EnergyMedicine"
     ],
-    "phone": ""
+    "phone_private": true
   },
   "quiet-presence": {
     "website": "https://quietpresencehealing.com"

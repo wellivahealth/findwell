@@ -1362,5 +1362,37 @@
   "licensure": "DX4576 (Maryland), NU200000224 (Washington, DC)",
   "verification": null,
   "seed": false
+ },
+ {
+  "slug": "thrive-health-wellness",
+  "name": "Thrive Health & Wellness",
+  "person": "Suzanne Paul",
+  "city": "Powhatan",
+  "state": "VA",
+  "categories": [
+   "IntegrativeMedicine"
+  ],
+  "licensure": "Virginia, 0024170308",
+  "verification": {
+   "what": "Virginia, 0024170308",
+   "source": "Virginia Department of Health Professions",
+   "date": "29 Nov 2026",
+   "by": "admin",
+   "recorded_at": "2026-11-29T22:51:01.176Z"
+  },
+  "seed": false
+ },
+ {
+  "slug": "laura-pelech-wellness",
+  "name": "Laura Pelech Wellness",
+  "person": "Laura Pelech",
+  "city": "Berne",
+  "state": "NY",
+  "categories": [
+   "Coaching"
+  ],
+  "licensure": "State licensed \u2014 number not provided",
+  "verification": null,
+  "seed": false
  }
 ]

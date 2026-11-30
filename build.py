@@ -618,6 +618,9 @@ def _apply_corrections():
         if (p.get("long") or "").strip() and \
                 (p.get("long") or "").strip() == (p.get("blurb") or "").strip():
             p["long"] = ""
+        # the practitioner gave us a phone number but asked us not to publish it
+        if p.get("phone_private"):
+            p["phone"] = ""
 
 _merge_approved()
 _apply_corrections()
@@ -1779,7 +1782,9 @@ def page_join():
               <p class="hint">The letters you sign with, as they should appear after your name. Leave blank if you don't use any.</p></div>
             <div class="field full"><label for="j-practice">Practice or business name *</label><input class="control" id="j-practice" name="Practice or business name" required><p class="err">Required.</p></div>
             <div class="field"><label for="j-email">Email *</label><input class="control" id="j-email" name="email" type="email" autocomplete="email" required><p class="err">Enter a working email address.</p></div>
-            <div class="field"><label for="j-phone">Phone *</label><input class="control" id="j-phone" name="Phone" type="tel" autocomplete="tel" required><p class="err">Required.</p></div>
+            <div class="field"><label for="j-phone">Phone *</label><input class="control" id="j-phone" name="Phone" type="tel" autocomplete="tel" required><p class="err">Required.</p>
+              <label class="check j-phone-hide"><input type="checkbox" name="Hide phone from listing" value="Yes"> Keep my phone number off my public listing</label>
+              <p class="hint">We still need it to reach you; visitors will contact you through your website or email instead.</p></div>
             <div class="field full"><label for="j-website">Website *</label><input class="control" id="j-website" name="Website" type="url" placeholder="http://" required><p class="err">Required.</p></div>
             <div class="field full"><label for="j-social">Social media</label><textarea class="control" id="j-social" name="Social media" placeholder="One URL per line."></textarea>
               <p class="hint">Add URLs for your Facebook, LinkedIn, Instagram or YouTube channels.</p></div>
@@ -2111,7 +2116,7 @@ def page_badge():
 
 
 EDITABLE = ["name", "person", "postnominals", "blurb", "long", "pricing", "payments", "insurance",
-            "telehealth", "phone", "email", "website", "social", "address", "city", "state", "zip",
+            "telehealth", "phone", "phone_private", "email", "website", "social", "address", "city", "state", "zip",
             "location_note", "credentials", "licensure", "training", "since", "affiliations",
             "categories", "logo"]
 

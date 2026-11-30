@@ -858,7 +858,7 @@ ${row('Training', s.training)}
 ${row('Integrative training', s.integrative || 'none reported')}
 ${row('Telehealth', s.telehealth)}${row('Physical location', s.physical)}
 ${row('Address', s.address)}
-${row('Email', s.email)}${row('Phone', s.phone)}${row('Website', s.website)}
+${row('Email', s.email)}${row('Phone', s.phone ? `${s.phone}${s.phonePrivate ? ' (keep off the listing)' : ''}` : '')}${row('Website', s.website)}
 ${row('Social', s.social)}
 ${row('Payments', s.payments.join(', '))}${row('Pricing', s.pricing)}
 ${row('Short description', s.short)}${row('Description', s.long)}
@@ -921,7 +921,8 @@ function readForm(form) {
   const split = (k) => g(k).split(',').map((s) => s.trim()).filter(Boolean);
   const s = {
     first: g('First name'), last: g('Last name'), post: g('Credentials after your name'), practice: g('Practice or business name'),
-    email: g('email'), phone: g('Phone'), website: g('Website'), social: g('Social media'),
+    email: g('email'), phone: g('Phone'), phonePrivate: g('Hide phone from listing') === 'Yes',
+    website: g('Website'), social: g('Social media'),
     physical: g('physical'), country: g('Country'),
     addr1: g('Address line 1'), addr2: g('Address line 2'),
     city: g('City'), state: normaliseState(g('State'), g('ZIP code'), g('Country')), zip: g('ZIP code'),
@@ -978,7 +979,7 @@ function toListing(s, coords, logoPath) {
     country: s.country || 'United States',
     lat: coords.lat ?? null, lng: coords.lng ?? null,
     telehealth: s.telehealth === 'Yes',
-    phone: s.phone, email: s.email, website: s.website,
+    phone: s.phone, phone_private: !!s.phonePrivate, email: s.email, website: s.website,
     social: s.social.split(/[\s,]+/).filter((u) => /^https?:/.test(u)),
     // Never leave a row blank when the applicant gave us something. Someone
     // who is licensed often puts everything in the licence field and leaves
@@ -1030,7 +1031,8 @@ const EDIT_SECTIONS = [
     ['insurance', 'Insurance', 'text', 'e.g. Not accepted, or which plans you take.'],
   ]],
   ['Contact and location', [
-    ['phone', 'Phone', 'text', 'Leave blank to keep your phone number off the listing.'],
+    ['phone', 'Phone', 'text', 'We keep this on file even if you hide it from your listing.'],
+    ['phone_private', 'Keep my phone number off my public listing', 'check'],
     ['website', 'Website', 'text'],
     ['social', 'Social media links', 'area', 'One link per line.'],
     ['address', 'Street address', 'text', 'Leave blank if you have no public premises.'],
@@ -1065,6 +1067,21 @@ async function editSig(env, slug, exp, mode = 'edit') {
   return hmac((env.SIGNING_SECRET || '').trim(), `${editMode(mode)}:${slug}:${exp}`);
 }
 
+/** A hidden phone is not in the public files: fetch it from the data so the
+ *  form can show it to the practitioner or staff. */
+async function withPrivatePhone(env, rec) {
+  if (!rec || !rec.phone_private || rec.phone) return rec;
+  try {
+    const of = await readFile(env, 'data/overrides.json');
+    const od = of ? JSON.parse(fromB64(of.content)) : {};
+    if (od[rec.slug] && od[rec.slug].phone) return { ...rec, phone: od[rec.slug].phone };
+    const lf = await readFile(env, 'data/listings.json');
+    const row = lf ? JSON.parse(fromB64(lf.content)).find((l) => l.slug === rec.slug) : null;
+    if (row && row.phone) return { ...rec, phone: row.phone };
+  } catch { /* the form still works, with the phone box empty */ }
+  return rec;
+}
+
 async function publishedRecord(env, slug) {
   if (!/^[a-z0-9-]{1,120}$/.test(slug || '')) return null;
   const base = env.SITE_URL || 'https://findwelldirectory.com';
@@ -1083,7 +1100,7 @@ function maskEmail(e) {
 const fieldText = (k, v) => {
   if (v === null || v === undefined || v === '—') return '';
   if (Array.isArray(v)) return v.join('\n');
-  if (k === 'telehealth') return v ? 'yes' : '';
+  if (k === 'telehealth' || k === 'phone_private') return v ? 'yes' : '';
   return String(v).replace(/\r\n/g, '\n').trim();
 };
 
@@ -1223,7 +1240,7 @@ async function handleEdit(request, env) {
     const mode = editMode(url.searchParams.get('mode'));
     const why = await checkEditToken(env, slug, exp, sig, mode);
     if (why) return linkProblem(why);
-    const rec = await publishedRecord(env, slug);
+    const rec = await withPrivatePhone(env, await publishedRecord(env, slug));
     if (!rec) return page('Not found', '<h1>We could not find that listing</h1>', 404);
     return editFormPage(rec, slug, exp, sig,
       mode === 'staff' ? '<strong>Staff editing.</strong> Everything here can be changed, and it goes live at once.' : '', mode === 'staff');
@@ -1234,17 +1251,17 @@ async function handleEdit(request, env) {
   const staff = editMode(String(form.get('mode') || '')) === 'staff';
   const why = await checkEditToken(env, slug, String(form.get('exp') || ''), String(form.get('sig') || ''), staff ? 'staff' : 'edit');
   if (why) return linkProblem(why);
-  const rec = await publishedRecord(env, slug);
+  const rec = await withPrivatePhone(env, await publishedRecord(env, slug));
   if (!rec) return page('Not found', '<h1>We could not find that listing</h1>', 404);
 
   // ---- what changed
   const changes = {};
   for (const k of staff ? [...EDIT_FIELD_KEYS, 'person', 'name'] : EDIT_FIELD_KEYS) {
-    const raw = k === 'telehealth' ? (form.get(k) ? 'yes' : '') : String(form.get(k) ?? '').replace(/\r\n/g, '\n').trim().slice(0, 6000);
+    const raw = (k === 'telehealth' || k === 'phone_private') ? (form.get(k) ? 'yes' : '') : String(form.get(k) ?? '').replace(/\r\n/g, '\n').trim().slice(0, 6000);
     if (raw === fieldText(k, rec[k])) continue;
     if (k === 'name' && !raw) continue;                     // a listing always has a name
     let v = raw;
-    if (k === 'telehealth') v = !!raw;
+    if (k === 'telehealth' || k === 'phone_private') v = !!raw;
     else if (k === 'social') v = raw.split(/[\s,]+/).filter((u) => /^https?:\/\//i.test(u));
     else if (k === 'since') { const y = parseInt(raw, 10); v = y > 1900 && y <= new Date().getFullYear() ? y : null; }
     else if (k === 'website' && v && !/^https?:\/\//i.test(v)) v = `https://${v}`;

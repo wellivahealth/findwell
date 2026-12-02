@@ -2917,5 +2917,42 @@
     "blurb": "I offer virtual wellness coaching for women who care for others at home or at work. Together, we look at what drains your energy and choose small changes that fit your week.",
     "long": "I’m Laura Pelech, a registered nurse and wellness coach in New York’s Capital District. I work with women who spend much of their day caring for others and want more time and energy for themselves. In individual coaching, we look at a typical week, identify where you want support, and choose one change to try before we meet again. I also offer Beyond Burnout, a small coaching group for caregivers, and community workshops. You’re welcome to book a free 15-minute phone consultation through my website.",
     "verified": false
+  },
+  {
+    "slug": "sunflower-wellness-center-llc",
+    "name": "Sunflower Wellness Center LLC",
+    "person": "Dr Emily Franklin",
+    "postnominals": "",
+    "logo": "/assets/img/providers/sunflower-wellness-center-llc.png",
+    "categories": [
+      "IntegrativeMedicine",
+      "TCM",
+      "Acupuncture"
+    ],
+    "city": "Santa Fe",
+    "state": "NM",
+    "zip": "87505",
+    "address": "",
+    "country": "United States",
+    "lat": 35.6876096,
+    "lng": -105.938456,
+    "telehealth": true,
+    "phone": "5054906370",
+    "phone_private": false,
+    "email": "info@swcnm.com",
+    "website": "https://dremilyfranklin.com/",
+    "social": [],
+    "credentials": "Nationally Certified Diplomate of Oriental Medicine, Dipl. O.M. (NCCAOM)\r\n\r\nNew Mexico Licensed Doctor of Oriental Medicine (DOM)",
+    "licensure": "NM 839",
+    "training": "Master of Science in Oriental Medicine (MSOM), Southwest Acupuncture College, Santa Fe, New Mexico, with clinical experience treating patients since 2000.\r\n\r\nFormal postgraduate training and certification in holistic nutrition through American Fitness Professionals and Associates (AFPA).\r\n\r\nExtensive post-graduate education and clinical experience in Functional Medicine, laboratory analysis, metabolic health, clinical nutrition, endocrine function, digestive health and immune function.",
+    "integrative_training": "Extensive postgraduate Functional Medicine training and ongoing professional education through multiple institutions, including the Kalish Institute, Blue Poppy, eLotus, Healthy Seminars and OptimalDX Academy.\r\n\r\nAreas of advanced clinical study include Functional Medicine assessment, comprehensive bloodwork analysis, metabolic health, insulin resistance, hormone balancing, immune health and individualized therapeutic approaches.",
+    "since": 2003,
+    "affiliations": "",
+    "pricing": "**INDIVIDUAL FUNCTIONAL MEDICINE CONSULTATIONS**\r\n\r\n- New Patient Functional Medicine Consultation: $325\r\n- Functional Medicine Follow-Up Consultation: $225\r\n- Supplement Review and Reset: $225\r\n- Comprehensive Bloodwork Review: $300\r\n\r\n**COMPREHENSIVE FUNCTIONAL MEDICINE PROGRAMS**\r\n\r\n- 90-Day Functional Medicine Program: $995 paid in full or 3 monthly payments of $375.\r\n- 60-Day CGM Discovery Program: $895 paid in full or 3 monthly payments of $335.\r\n- 60-Day Bloodwork Analysis & Personalized Treatment Program: $795.\r\n- 6-Month Cardiovascular Health Program: $1,695 paid in full or 6 monthly payments of $300.\r\n\r\nAll Functional Medicine consultations and programs are available via telemedicine throughout New Mexico.\r\n\r\nVisit my website for comprehensive service and program descriptions, program inclusions and convenient online scheduling.",
+    "payments": "Credit Cards",
+    "insurance": "Not accepted",
+    "blurb": "I provide comprehensive, individualized Functional Medicine care to help you understand the root causes of your health concerns and achieve lasting improvements in your health. My approach combines detailed health assessments, advanced bloodwork analysis, personalized therapeutic recommendations and metabolic health optimization. Virtual consultations are available throughout New Mexico.",
+    "long": "As a Functional Medicine practitioner, Doctor of Oriental Medicine and Clinical Nutritionist with over 25 years of clinical experience, I help patients gain a deeper understanding of their health and develop personalized strategies for meaningful, lasting improvement.\r\n\r\nMy approach recognizes your unique biochemistry, health history, lifestyle and individual needs. Through comprehensive health assessments, detailed bloodwork analysis and thoughtful evaluation of your symptoms, we explore the complex relationships that influence your health.\r\n\r\nMy areas of clinical focus include metabolic health, blood sugar regulation, insulin resistance, hormonal health, digestive health and chronic inflammation.\r\n\r\nI offer comprehensive Functional Medicine consultations, in-depth bloodwork reviews, personalized supplement assessments, continuous glucose monitoring guidance and comprehensive care packages.\r\n\r\nMy goal is to help you become an informed, empowered participant in your own health, with practical recommendations and personalized professional guidance.\r\n\r\nVirtual Functional Medicine consultations are available throughout New Mexico.",
+    "verified": false
   }
 ]

@@ -2961,5 +2961,40 @@
       "by": "admin",
       "recorded_at": "2026-12-03T00:06:10.784Z"
     }
+  },
+  {
+    "slug": "a-mission-for-michael",
+    "name": "A MISSION FOR MICHAEL",
+    "person": "Andrea Moore",
+    "postnominals": "AMFT",
+    "logo": "/assets/img/providers/a-mission-for-michael.png",
+    "categories": [
+      "Counseling"
+    ],
+    "city": "SAN JUAN CAPISTRANO",
+    "state": "CA",
+    "zip": "92675",
+    "address": "31101 PASEO VALENCIA, SAN JUAN CAPISTRANO, CA 92675",
+    "country": "United States",
+    "lat": 33.511553511641,
+    "lng": -117.63741980699,
+    "telehealth": true,
+    "phone": "(949) 731-6026",
+    "phone_private": false,
+    "email": "andrea.moore.amissionformichael@proton.me",
+    "website": "https://amfmtreatment.com/staff/andrea-moore/",
+    "social": [],
+    "credentials": "AMFM",
+    "licensure": "No state licensure exists for this discipline",
+    "training": "AMFT",
+    "integrative_training": "",
+    "since": 2016,
+    "affiliations": "",
+    "pricing": "Residential Treatment\r\nShort-Term Treatment\r\nLong-Term Treatment\r\nPsychiatric Residential Treatment\r\nPartial Hospitalization\r\nIntensive Outpatient\r\nOutpatient Program / OP\r\nIndividual Therapy",
+    "payments": "Cash, Insurance, Checks, Credit Cards",
+    "insurance": "Accepted — verify your plan with the practice",
+    "blurb": "AMFM is an integrative treatment provider specializing in acute primary psychiatric and dual-diagnosis care. We Treat A Variety Of Different Conditions. Each With A Specially Strategized Proven Therapeutic Approach.",
+    "long": "List of Services:\r\nResidential Treatment\r\nShort-Term Treatment\r\nLong-Term Treatment\r\nPsychiatric Residential Treatment\r\nPartial Hospitalization\r\nIntensive Outpatient\r\nOutpatient Program / OP\r\nIndividual Therapy \r\n\r\nLicenses & Accreditations:\r\nWashington State Department of Health\r\nMinnesota Department of Health\r\nThe Joint Commission\r\nNational Association for Behavioral Healthcare\r\nNational Association of Addiction Treatment Providers\r\nCalifornia Department of Social Services\r\nCalifornia Department of Health Care Services\r\nVirginia Department of Behavioral Health and Developmental Services\r\nMinnesota Department of Human Services",
+    "verified": false
   }
 ]

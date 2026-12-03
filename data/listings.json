@@ -2996,5 +2996,40 @@
     "blurb": "AMFM is an integrative treatment provider specializing in acute primary psychiatric and dual-diagnosis care. We Treat A Variety Of Different Conditions. Each With A Specially Strategized Proven Therapeutic Approach.",
     "long": "List of Services:\r\nResidential Treatment\r\nShort-Term Treatment\r\nLong-Term Treatment\r\nPsychiatric Residential Treatment\r\nPartial Hospitalization\r\nIntensive Outpatient\r\nOutpatient Program / OP\r\nIndividual Therapy \r\n\r\nLicenses & Accreditations:\r\nWashington State Department of Health\r\nMinnesota Department of Health\r\nThe Joint Commission\r\nNational Association for Behavioral Healthcare\r\nNational Association of Addiction Treatment Providers\r\nCalifornia Department of Social Services\r\nCalifornia Department of Health Care Services\r\nVirginia Department of Behavioral Health and Developmental Services\r\nMinnesota Department of Human Services",
     "verified": false
+  },
+  {
+    "slug": "mission-prep-teen-treatment",
+    "name": "Mission Prep Teen Treatment",
+    "person": "Marissa Dvorscak",
+    "postnominals": "LMFT",
+    "logo": "/assets/img/providers/mission-prep-teen-treatment.png",
+    "categories": [
+      "Counseling"
+    ],
+    "city": "BONSALL",
+    "state": "CA",
+    "zip": "92003",
+    "address": "7082 EAGLE MOUNTAIN RD, BONSALL, CA 92003",
+    "country": "United States",
+    "lat": 33.26824947753,
+    "lng": -117.180494702368,
+    "telehealth": true,
+    "phone": "(760) 762-3632",
+    "phone_private": false,
+    "email": "marissa.dvorscak.missionprephealthcare@proton.me",
+    "website": "https://missionprephealthcare.com/staff/marissa-dvorscak/",
+    "social": [],
+    "credentials": "LMFT\r\nThe Joint Commission\r\nCalifornia Department of Health Care Services\r\nNational Association of Addiction Treatment Providers\r\nSAMHSA",
+    "licensure": "No state licensure exists for this discipline",
+    "training": "LMFT",
+    "integrative_training": "",
+    "since": 2016,
+    "affiliations": "",
+    "pricing": "Residential Mental Health Treatment\r\nOutpatient Mental Health Treatment\r\nIntensive Outpatient Program\r\nSummer Program",
+    "payments": "Insurance, Cash, Checks, Credit Cards",
+    "insurance": "Accepted — verify your plan with the practice",
+    "blurb": "Mission Prep Healthcare serves as a specialized adolescent mental health provider, focusing on teens/adolescents aged 12-17. The comprehensive set of services includes residential, outpatient, and telehealth options, designed to address a wide range of adolescent mental health challenges, from anxiety and depression to trauma and technology dependence. Mission Prep’s approach is uniquely tailored for teens, integrating therapeutic support with academic assistance and family involvement to create a holistic, supportive recovery environment.",
+    "long": "Programs:\r\nResidential Mental Health Treatment\r\nOutpatient Mental Health Treatment\r\nIntensive Outpatient Program\r\nSummer Program\r\n\r\nWhat we treat:\r\nAnxiety\r\nDepression\r\nBipolar Disorder\r\nMood And Thought Disorder\r\nTrauma And PTSD\r\nADHD\r\nSchizophrenia\r\nTechnology Dependence\r\nAcademic & Social Challenges\r\nSelf-Harm\r\nPsychosis\r\nAnger Treatment\r\nTrauma and Abuse Treatment",
+    "verified": false
   }
 ]

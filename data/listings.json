@@ -2953,6 +2953,13 @@
     "insurance": "Not accepted",
     "blurb": "I provide comprehensive, individualized Functional Medicine care to help you understand the root causes of your health concerns and achieve lasting improvements in your health. My approach combines detailed health assessments, advanced bloodwork analysis, personalized therapeutic recommendations and metabolic health optimization. Virtual consultations are available throughout New Mexico.",
     "long": "As a Functional Medicine practitioner, Doctor of Oriental Medicine and Clinical Nutritionist with over 25 years of clinical experience, I help patients gain a deeper understanding of their health and develop personalized strategies for meaningful, lasting improvement.\r\n\r\nMy approach recognizes your unique biochemistry, health history, lifestyle and individual needs. Through comprehensive health assessments, detailed bloodwork analysis and thoughtful evaluation of your symptoms, we explore the complex relationships that influence your health.\r\n\r\nMy areas of clinical focus include metabolic health, blood sugar regulation, insulin resistance, hormonal health, digestive health and chronic inflammation.\r\n\r\nI offer comprehensive Functional Medicine consultations, in-depth bloodwork reviews, personalized supplement assessments, continuous glucose monitoring guidance and comprehensive care packages.\r\n\r\nMy goal is to help you become an informed, empowered participant in your own health, with practical recommendations and personalized professional guidance.\r\n\r\nVirtual Functional Medicine consultations are available throughout New Mexico.",
-    "verified": false
+    "verified": false,
+    "verification": {
+      "what": "NM 839",
+      "source": "National NPI Registry",
+      "date": "3 Dec 2026",
+      "by": "admin",
+      "recorded_at": "2026-12-03T00:06:10.784Z"
+    }
   }
 ]

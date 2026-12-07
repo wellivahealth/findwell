@@ -3068,5 +3068,46 @@
     "blurb": "Foundational Vitality offers personalized online integrative health coaching for midlife professionals experiencing low energy, brain fog, and diminished physical and mental capacity. Combining Eastern medicine principles with Western health science, the ASCEND Method provides individualized education, practical strategies, and one-on-one support to help clients build sustainable energy, resilience, and long-term well-being.",
     "long": "Foundational Vitality was founded by Heather Sosa, MAOM, L.Ac., Dipl. Ac., a nationally board-certified acupuncturist licensed in Arizona with a background in Eastern medicine, Western healthcare, and holistic health education.\r\n\r\nThrough the ASCEND Method, a personalized 12-week integrative health coaching program, Heather helps driven professionals better understand their health, identify factors that may be limiting their energy and capacity, and develop sustainable lifestyle strategies.\r\n\r\nHer approach combines Eastern medicine principles, contemporary health science, nutrition education, stress management, and individualized lifestyle guidance. Clients receive weekly one-on-one sessions and ongoing support rather than a generic, self-directed wellness course.\r\n\r\nFoundational Vitality operates as a virtual health coaching practice based in New Mexico. Coaching services are educational and supportive and complement, rather than replace, medical care.",
     "verified": false
+  },
+  {
+    "slug": "chirophysics",
+    "name": "Chirophysics",
+    "person": "Dr. Zach Amato",
+    "postnominals": "Dr. Zach Amato",
+    "logo": "/assets/img/providers/chirophysics.jpg",
+    "categories": [
+      "Chiropractic"
+    ],
+    "city": "Waunakee",
+    "state": "WI",
+    "zip": "53597",
+    "address": "114 E Main Street Suite 217, Waunakee, WI 53597",
+    "country": "United States",
+    "lat": 43.191870404571,
+    "lng": -89.454297304976,
+    "telehealth": false,
+    "phone": "6088494646",
+    "phone_private": true,
+    "email": "zamato@chirophysicswi.com",
+    "website": "https://chirophysicswi.com/",
+    "social": [
+      "https://www.facebook.com/profile.php?id=61552930726698",
+      "https://www.instagram.com/chirophysics/",
+      "https://www.linkedin.com/in/dr-zach-amato-649378b8/",
+      "https://www.youtube.com/channel/UCC7_r3xNnsCBpPWu7wLe4nw",
+      "https://www.pinterest.com/chirophysicswi/"
+    ],
+    "credentials": "—",
+    "licensure": "No state licensure exists for this discipline",
+    "training": "N/A",
+    "integrative_training": "",
+    "since": 2016,
+    "affiliations": "",
+    "pricing": "N/a",
+    "payments": "Cash",
+    "insurance": "Not accepted",
+    "blurb": "NUCCA upper cervical chiropractic\r\nUpper cervical spine alignment assessments\r\nGentle, precise chiropractic adjustments\r\nChiropractic consultations and examinations",
+    "long": "Chirophysics lists later office hours on Tuesdays and Thursdays, a detail that may be helpful for people planning a chiropractic visit around work or other commitments. The Waunakee, Wisconsin, practice also posts hours on Mondays and Wednesdays. Dr. Zach Amato’s consultations introduce NUCCA, the method used at this office to evaluate alignment near the top of the neck and decide how an adjustment should be applied. Anyone arranging a trip from elsewhere in the Madison region can ask when appointments are available. The clinic uses imaging and physical findings to plan gentle contact focused on the upper neck when appropriate. Those planning their first visit can also ask what to allow time for, from a conversation about their concerns to any examination Amato recommends.",
+    "verified": false
   }
 ]

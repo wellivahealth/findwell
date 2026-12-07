@@ -3108,6 +3108,13 @@
     "insurance": "Not accepted",
     "blurb": "NUCCA upper cervical chiropractic\r\nUpper cervical spine alignment assessments\r\nGentle, precise chiropractic adjustments\r\nChiropractic consultations and examinations",
     "long": "Chirophysics lists later office hours on Tuesdays and Thursdays, a detail that may be helpful for people planning a chiropractic visit around work or other commitments. The Waunakee, Wisconsin, practice also posts hours on Mondays and Wednesdays. Dr. Zach Amato’s consultations introduce NUCCA, the method used at this office to evaluate alignment near the top of the neck and decide how an adjustment should be applied. Anyone arranging a trip from elsewhere in the Madison region can ask when appointments are available. The clinic uses imaging and physical findings to plan gentle contact focused on the upper neck when appropriate. Those planning their first visit can also ask what to allow time for, from a conversation about their concerns to any examination Amato recommends.",
-    "verified": false
+    "verified": false,
+    "verification": {
+      "what": "Credentials confirmed",
+      "source": "National NPI Registry",
+      "date": "7 Dec 2026",
+      "by": "admin",
+      "recorded_at": "2026-12-07T20:13:39.607Z"
+    }
   }
 ]

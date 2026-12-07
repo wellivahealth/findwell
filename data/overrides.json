@@ -186,7 +186,17 @@
   "healing-options": {
     "categories": [
       "EnergyMedicine"
-    ]
+    ],
+    "blurb": "The body wants to heal. It knows how. Sometimes it just needs someone who can understand what it’s trying to communicate through its symptoms. I see clients in person in Tucson and remotely around the world.",
+    "long": "The body wants to heal. It knows how. Sometimes it just needs someone who can understand what it’s trying to communicate through its symptoms. I don’t diagnose. I don’t prescribe. I don’t manage symptoms. What I do is help you understand what your body is saying with its symptoms. I see clients in person in Tucson and remotely around the world.",
+    "social": [
+      "https://www.instagram.com/amyhealingoptions/"
+    ],
+    "location_note": "I see people at my home office in northwest Tucson and remotely around the world.",
+    "credentials": "Reiki Master Teacher; Eden Energy Medicine Advanced Practitioner (EEM-AP); Certified Nutrition Coach",
+    "training": "Eden Method four-year Advanced Practitioner Certification Program graduate; Reiki Master Teacher attunement, Food Matters Nutrition Certification Program",
+    "affiliations": "International Association of Reiki Professionals (IARP)",
+    "logo": "/assets/img/providers/healing-options-202612072216.png"
   },
   "divine-ocatve": {
     "categories": [

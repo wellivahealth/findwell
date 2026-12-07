@@ -75,5 +75,19 @@
     "email": "",
     "recheck": false,
     "by": "practitioner"
+  },
+  {
+    "slug": "vega-star-healings",
+    "name": "Vega Star Healings",
+    "at": "2026-12-07T22:47:34.393Z",
+    "changed": [
+      "long",
+      "training",
+      "logo"
+    ],
+    "added": [],
+    "email": "",
+    "recheck": false,
+    "by": "practitioner"
   }
 ]

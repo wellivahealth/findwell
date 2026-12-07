@@ -3161,5 +3161,45 @@
       "by": "admin",
       "recorded_at": "2026-12-07T20:20:22.155Z"
     }
+  },
+  {
+    "slug": "embodied-health",
+    "name": "Embodied Health",
+    "person": "Nicole Argo-Ma",
+    "postnominals": "MN-NP",
+    "logo": null,
+    "categories": [
+      "IntegrativeMedicine",
+      "Coaching",
+      "Herbalism"
+    ],
+    "city": "Toronto",
+    "state": "ON",
+    "zip": "M4N2A8",
+    "address": "",
+    "country": "Canada",
+    "lat": 43.6534817,
+    "lng": -79.3839347,
+    "telehealth": true,
+    "phone": "416-356-8374",
+    "phone_private": true,
+    "email": "nicole@nicoleargoma.com",
+    "website": "https://nicoleargoma.com/",
+    "social": [
+      "https://www.instagram.com/nicoleargoma.np/",
+      "https://www.facebook.com/embodiedhealthclinic"
+    ],
+    "credentials": "Master of Nursing - Nurse Practitioner",
+    "licensure": "Ontario, 14041208",
+    "training": "University of Toronto: Master of Nursing - Nurse Practitioner\r\nAndrews University: Bachelor of Science Nursing",
+    "integrative_training": "",
+    "since": 2014,
+    "affiliations": "",
+    "pricing": "Discovery Call 15 min - Complimentary\r\nInitial Appointment 60 min - $225\r\nFollow-Up Appointment 30 min - $125\r\nQuick Check-In 15 min - $75",
+    "payments": "Credit Cards",
+    "insurance": "Not accepted",
+    "blurb": "Embodied Health is a virtual integrative women's health practice based in Ontario, offering nurse practitioner care for women’s hormonal health including PMOS (formerly PCOS), endometriosis, fertility support, and perimenopause and menopause.",
+    "long": "Integrative women’s health practice supporting women with PMOS (formerly PCOS), endometriosis, fertility concerns, and perimenopause and menopause. Approach to care draws on lifestyle medicine, nutritional supplements, botanical medicine, and prescription medication where appropriate — always within the context of the whole person.\r\n\r\nNicole is a nurse practitioner with over 14 years of clinical experience. Her own journey with infertility illuminated the large gaps in care in Women’s Health and ultimately inspired her to further her study and shift her focus to this area. Her understanding of the strength of the mind-body connection as well as the innate capacity of our bodies for healing bring a depth to each appointment that looks beyond the symptoms, identifies patterns and supports each person as a whole. Her warmth, care, curiosity and optimism are brought to each appointment, and she strives to create a space where women feel heard and trusted.",
+    "verified": false
   }
 ]

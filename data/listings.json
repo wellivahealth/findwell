@@ -3153,6 +3153,13 @@
     "insurance": "Not accepted",
     "blurb": "At Maine Natural Medicine, care begins by meeting each patient where they are—physically, mentally, emotionally, and environmentally. We take time to listen to and understand your unique history, goals and challenges. Working together, we will utilize lifestyle modifications, diet, nutrition, supplementation, and evidence-based therapies to help achieve optimal and lasting health.",
     "long": "Maine Natural Medicine is rooted in the belief that there is a healer within all of us, and that the practitioner's primary job should be to put herself out of work. That being said, your first visit at MNM will involve a comprehensive breakdown of your health history, current challenges and future goals. Illness and health are not easily compartmentalized, and we pride ourselves in our commitment to whole person care. If deemed necessary we may order labs, suggest dietary or supplementation plans, or work with a number of other evidence-based healing modalities available in our office. But care does not stop once you step out the door. Dr. Sachsman knows from years of clinical and personal experience that healing takes time, and will help you build a plan specifically tailored to your health needs and long-term resilience. Practice specialties include but are not limited to: Lyme disease and co-infections, mold related illnesses, GI issues, feminine health, autoimmunity and feeding disorders.",
-    "verified": false
+    "verified": false,
+    "verification": {
+      "what": "Maine, NP544",
+      "source": "National NPI Registry",
+      "date": "7 Dec 2026",
+      "by": "admin",
+      "recorded_at": "2026-12-07T20:20:22.155Z"
+    }
   }
 ]

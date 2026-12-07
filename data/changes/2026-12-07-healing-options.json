@@ -2,10 +2,11 @@
   "slug": "healing-options",
   "name": "Healing Options",
   "add": [
+    "Coaching",
     "Nutrition"
   ],
   "current": [
     "EnergyMedicine"
   ],
-  "requested_at": "2026-12-07T22:16:02.501Z"
+  "requested_at": "2026-12-07T22:20:17.730Z"
 }

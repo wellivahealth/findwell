@@ -58,5 +58,22 @@
     "email": "",
     "recheck": false,
     "by": "practitioner"
+  },
+  {
+    "slug": "healing-options",
+    "name": "Healing Options",
+    "at": "2026-12-07T22:20:17.890Z",
+    "changed": [
+      "blurb",
+      "long",
+      "payments"
+    ],
+    "added": [
+      "Coaching",
+      "Nutrition"
+    ],
+    "email": "",
+    "recheck": false,
+    "by": "practitioner"
   }
 ]

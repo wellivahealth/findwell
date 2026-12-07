@@ -3031,5 +3031,42 @@
     "blurb": "Mission Prep Healthcare serves as a specialized adolescent mental health provider, focusing on teens/adolescents aged 12-17. The comprehensive set of services includes residential, outpatient, and telehealth options, designed to address a wide range of adolescent mental health challenges, from anxiety and depression to trauma and technology dependence. Mission Prep’s approach is uniquely tailored for teens, integrating therapeutic support with academic assistance and family involvement to create a holistic, supportive recovery environment.",
     "long": "Programs:\r\nResidential Mental Health Treatment\r\nOutpatient Mental Health Treatment\r\nIntensive Outpatient Program\r\nSummer Program\r\n\r\nWhat we treat:\r\nAnxiety\r\nDepression\r\nBipolar Disorder\r\nMood And Thought Disorder\r\nTrauma And PTSD\r\nADHD\r\nSchizophrenia\r\nTechnology Dependence\r\nAcademic & Social Challenges\r\nSelf-Harm\r\nPsychosis\r\nAnger Treatment\r\nTrauma and Abuse Treatment",
     "verified": false
+  },
+  {
+    "slug": "foundational-vitality-llc",
+    "name": "Foundational Vitality LLC",
+    "person": "Heather Sosa",
+    "postnominals": "MAOM, L. Ac., Dipl. Ac.",
+    "logo": "/assets/img/providers/foundational-vitality-llc.png",
+    "categories": [
+      "Coaching"
+    ],
+    "city": "Deming",
+    "state": "NM",
+    "zip": "88030-8443",
+    "address": "",
+    "country": "United States",
+    "lat": 32.2627416,
+    "lng": -107.7581979,
+    "telehealth": true,
+    "phone": "15754944120",
+    "phone_private": true,
+    "email": "hsosa@foundationalvitality.com",
+    "website": "https://www.foundationalvitality.com",
+    "social": [
+      "https://www.instagram.com/heathersosa.health/"
+    ],
+    "credentials": "National Board-Certified Diplomate of Acupuncture (NCCAOM), Certificate No. 853921",
+    "licensure": "Arizona, LAC-012295",
+    "training": "Master of Acupuncture and Oriental Medicine (MAOM), Arizona School of Acupuncture and Oriental Medicine, 2024.\r\n\r\nUndergraduate coursework in holistic coaching, homeopathy, and stress management, University of New Mexico.\r\n\r\nThree years of Emergency Medical Services education through Doña Ana Community College and the University of New Mexico School of Medicine's Emergency Medical Services Academy, culminating in paramedic program completion in 2012 and National Registry Paramedic certification in 2013.\r\n\r\nAdditional training in Advanced Medical Life Support (AMLS) and Prehospital Trauma Life Support (PHTLS).",
+    "integrative_training": "",
+    "since": 2025,
+    "affiliations": "",
+    "pricing": "Complimentary 60-minute discovery call.\r\n\r\nASCEND Method: Personalized 12-week integrative health coaching program — $4,900.\r\n\r\nPaid-in-full and monthly installment options available.",
+    "payments": "Credit Cards, Debit Cards",
+    "insurance": "Not accepted",
+    "blurb": "Foundational Vitality offers personalized online integrative health coaching for midlife professionals experiencing low energy, brain fog, and diminished physical and mental capacity. Combining Eastern medicine principles with Western health science, the ASCEND Method provides individualized education, practical strategies, and one-on-one support to help clients build sustainable energy, resilience, and long-term well-being.",
+    "long": "Foundational Vitality was founded by Heather Sosa, MAOM, L.Ac., Dipl. Ac., a nationally board-certified acupuncturist licensed in Arizona with a background in Eastern medicine, Western healthcare, and holistic health education.\r\n\r\nThrough the ASCEND Method, a personalized 12-week integrative health coaching program, Heather helps driven professionals better understand their health, identify factors that may be limiting their energy and capacity, and develop sustainable lifestyle strategies.\r\n\r\nHer approach combines Eastern medicine principles, contemporary health science, nutrition education, stress management, and individualized lifestyle guidance. Clients receive weekly one-on-one sessions and ongoing support rather than a generic, self-directed wellness course.\r\n\r\nFoundational Vitality operates as a virtual health coaching practice based in New Mexico. Coaching services are educational and supportive and complement, rather than replace, medical care.",
+    "verified": false
   }
 ]

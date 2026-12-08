@@ -89,5 +89,18 @@
     "email": "",
     "recheck": false,
     "by": "practitioner"
+  },
+  {
+    "slug": "natural-kare-and-wellness-llc",
+    "name": "Natural Kare and Wellness, LLC.",
+    "at": "2026-12-08T00:50:55.923Z",
+    "changed": [
+      "blurb",
+      "logo"
+    ],
+    "added": [],
+    "email": "",
+    "recheck": false,
+    "by": "practitioner"
   }
 ]

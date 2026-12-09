@@ -161,5 +161,21 @@
     "email": "",
     "recheck": false,
     "by": "practitioner"
+  },
+  {
+    "slug": "akiva-benav-llc",
+    "name": "Akiva Benav LLC",
+    "at": "2026-12-09T19:32:03.340Z",
+    "changed": [
+      "location_note",
+      "credentials",
+      "training"
+    ],
+    "added": [
+      "IntegrativeMedicine"
+    ],
+    "email": "",
+    "recheck": false,
+    "by": "practitioner"
   }
 ]

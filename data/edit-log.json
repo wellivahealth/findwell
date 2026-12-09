@@ -112,5 +112,16 @@
     "email": "pending",
     "recheck": false,
     "by": "practitioner"
+  },
+  {
+    "slug": "quiet-presence",
+    "name": "Quiet Presence",
+    "at": "2026-12-09T02:23:48.837Z",
+    "changed": [
+      "email"
+    ],
+    "added": [],
+    "email": "confirmed",
+    "recheck": false
   }
 ]

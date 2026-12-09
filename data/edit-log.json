@@ -190,5 +190,17 @@
     "email": "",
     "recheck": false,
     "by": "practitioner"
+  },
+  {
+    "slug": "foundational-vitality-llc",
+    "name": "Foundational Vitality LLC",
+    "at": "2026-12-09T19:54:35.880Z",
+    "changed": [
+      "pricing"
+    ],
+    "added": [],
+    "email": "",
+    "recheck": false,
+    "by": "practitioner"
   }
 ]

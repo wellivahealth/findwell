@@ -147,5 +147,19 @@
     "added": [],
     "email": "confirmed",
     "recheck": false
+  },
+  {
+    "slug": "akiva-benav-llc",
+    "name": "Akiva Benav LLC",
+    "at": "2026-12-09T19:29:56.354Z",
+    "changed": [
+      "postnominals",
+      "credentials",
+      "training"
+    ],
+    "added": [],
+    "email": "",
+    "recheck": false,
+    "by": "practitioner"
   }
 ]

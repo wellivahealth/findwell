@@ -123,5 +123,18 @@
     "added": [],
     "email": "confirmed",
     "recheck": false
+  },
+  {
+    "slug": "palate-to-plate",
+    "name": "Palate to Plate",
+    "at": "2026-12-09T19:04:17.006Z",
+    "changed": [
+      "phone",
+      "location_note"
+    ],
+    "added": [],
+    "email": "pending",
+    "recheck": false,
+    "by": "practitioner"
   }
 ]

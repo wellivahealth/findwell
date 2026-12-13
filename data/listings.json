@@ -1459,7 +1459,14 @@
     "insurance": "Not accepted",
     "blurb": "At The Whole Story, I help older adults strengthen their bones and improve bone mineral density using nutrition and lifestyle. Clients can choose from 1:1 or group sessions. When you work with me, you will experience a food-first approach, gentle nutrition and compassionate care.",
     "long": "I help older adults to improve their bone density and strengthen their bones. In my practice I find that people often feel fragile and overwhelmed after being told they’re at high risk for fractures.\r\n   Many people tell me that they feel like it is a full time job just to eat the right foods and take the right supplements to strengthen their bones. Together we work on simplifying the process and building strength, resilience and confidence in their body.\r\n   I am a Certified Nutrition Specialist based in Virginia, and licensed in Maryland, Pennsylvania, North Carolina and Illinois. I have worked in the field of Nutrition for the past 40 years. When you work with me, you will experience a food-first approach, gentle nutrition and compassionate care.",
-    "verified": false
+    "verified": false,
+    "verification": {
+      "what": "Maryland DX5327; Pennsylvania DN009331; Illinois 164.025294; North Carolina NU000042",
+      "source": "the Commission on Dietetic Registration, for RD or RDN",
+      "date": "13 Dec 2026",
+      "by": "admin",
+      "recorded_at": "2026-12-13T17:35:32.145Z"
+    }
   },
   {
     "slug": "hudson-spine-health",

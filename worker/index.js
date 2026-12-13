@@ -1523,6 +1523,70 @@ async function dailySummary(env) {
 
 // ---------------------------------------------------------------- routes
 
+/** The email with Approve and Decline buttons, checks done first. */
+async function notifyAdmin(env, id, s) {
+  const sig = await hmac((env.SIGNING_SECRET || '').trim(), id);
+  const base = env.SITE_URL || 'https://findwelldirectory.com';
+
+  // run the checks before the notification goes out, so the email arrives
+  // with the homework done rather than just the answers the applicant gave
+  let checks = [], places = [], npi = null, confirm = null;
+  try {
+    const preview = {
+      slug: slugify(s.practice), state: s.state,
+      categories: s.scope.map((x) => SCOPE_TO_KEY[x]).filter(Boolean),
+      credentials: s.certs, licensure: s.license, training: s.training,
+    };
+    const current = await readFile(env, 'data/listings.json');
+    const existing = current ? JSON.parse(fromB64(current.content)) : [];
+    checks = preChecks(s, preview, existing);
+    places = sourcesFor(preview);
+    if (wantsNpi(preview, s.license)) npi = await npiCheck(`${s.first} ${s.last}`, s.state, s.license);
+    const board = boardFor(preview);
+    if (board && (preview.categories || []).some(isLicensed) && looksLikeLicence(s.license)) {
+      const csig = await hmac((env.SIGNING_SECRET || '').trim(), `${id}:confirm`);
+      confirm = {
+        board: board.name, boardUrl: board.url, what: confirmWhat(s, preview),
+        url: `${base}/api/approve?id=${encodeURIComponent(id)}&sig=${sig}&confirm=${csig}`,
+      };
+    }
+  } catch { /* the notification matters more than the checks */ }
+  return sendEmail(env, {
+      to: env.ADMIN_EMAIL, replyTo: s.email,
+      subject: `New application — ${s.practice}`
+        + (/^(yes|tell me more)$/i.test(s.openins || '') ? ` · Welliva: ${s.openins}` : ''),
+      html: adminEmail(s,
+        `${base}/api/approve?id=${encodeURIComponent(id)}&sig=${sig}`,
+        `${base}/api/decline?id=${encodeURIComponent(id)}&sig=${sig}`,
+        checks, places, npi, confirm),
+    });
+}
+
+/** GET /api/renotify — one-off: resend the approval email for applications
+ *  received since RENOTIFY_SINCE whose first email went astray. Each is sent
+ *  once (marked renotified_at), always to ADMIN_EMAIL, so the link is harmless. */
+const RENOTIFY_SINCE = '2026-12-08T00:00:00Z';
+async function handleRenotify(request, env) {
+  const dir = await readFile(env, 'data/pending');
+  const files = Array.isArray(dir) ? dir.filter((f) => f.name.endsWith('.json')) : [];
+  const sent = [], marks = [];
+  for (const f of files) {
+    const id = f.name.replace(/\.json$/, '');
+    const raw = await readFile(env, `data/pending/${f.name}`);
+    if (!raw) continue;
+    const s = JSON.parse(fromB64(raw.content));
+    if (s.renotified_at || !s.received_at || s.received_at < RENOTIFY_SINCE) continue;
+    await notifyAdmin(env, id, s);
+    s.renotified_at = new Date().toISOString();
+    marks.push({ path: `data/pending/${f.name}`, contentBase64: b64(JSON.stringify(s, null, 2)) });
+    sent.push(s.practice);
+  }
+  if (marks.length) await commitFiles(env, `Resent approval emails: ${sent.length}`, marks);
+  return page('Resent', sent.length
+    ? `<h1>Sent ${sent.length} approval email${sent.length === 1 ? '' : 's'}</h1><p>To ${esc(env.ADMIN_EMAIL || '')}:</p><ul style="padding-left:1.1rem;list-style:disc">${sent.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>`
+    : '<h1>Nothing to resend</h1><p>Every recent application has already had its email resent.</p>');
+}
+
 async function handleApply(request, env) {
   const form = await request.formData();
   const s = readForm(form);
@@ -1583,42 +1647,8 @@ async function handleApply(request, env) {
 
   await commitFiles(env, `Application: ${s.practice}`, files);
 
-  const sig = await hmac((env.SIGNING_SECRET || '').trim(), id);
-  const base = env.SITE_URL || 'https://findwelldirectory.com';
-
-  // run the checks before the notification goes out, so the email arrives
-  // with the homework done rather than just the answers the applicant gave
-  let checks = [], places = [], npi = null, confirm = null;
-  try {
-    const preview = {
-      slug: slugify(s.practice), state: s.state,
-      categories: s.scope.map((x) => SCOPE_TO_KEY[x]).filter(Boolean),
-      credentials: s.certs, licensure: s.license, training: s.training,
-    };
-    const current = await readFile(env, 'data/listings.json');
-    const existing = current ? JSON.parse(fromB64(current.content)) : [];
-    checks = preChecks(s, preview, existing);
-    places = sourcesFor(preview);
-    if (wantsNpi(preview, s.license)) npi = await npiCheck(`${s.first} ${s.last}`, s.state, s.license);
-    const board = boardFor(preview);
-    if (board && (preview.categories || []).some(isLicensed) && looksLikeLicence(s.license)) {
-      const csig = await hmac((env.SIGNING_SECRET || '').trim(), `${id}:confirm`);
-      confirm = {
-        board: board.name, boardUrl: board.url, what: confirmWhat(s, preview),
-        url: `${base}/api/approve?id=${encodeURIComponent(id)}&sig=${sig}&confirm=${csig}`,
-      };
-    }
-  } catch { /* the notification matters more than the checks */ }
   await Promise.all([
-    sendEmail(env, {
-      to: env.ADMIN_EMAIL, replyTo: s.email,
-      subject: `New application — ${s.practice}`
-        + (/^(yes|tell me more)$/i.test(s.openins || '') ? ` · Welliva: ${s.openins}` : ''),
-      html: adminEmail(s,
-        `${base}/api/approve?id=${encodeURIComponent(id)}&sig=${sig}`,
-        `${base}/api/decline?id=${encodeURIComponent(id)}&sig=${sig}`,
-        checks, places, npi, confirm),
-    }),
+    notifyAdmin(env, id, s),
     sendEmail(env, {
       to: s.email,
       subject: 'We have your FindWell Directory application',
@@ -2122,6 +2152,7 @@ export default {
       if (url.pathname === '/api/edit-email') return await handleEditEmail(request, env);
       if (url.pathname === '/api/change') return await handleChange(request, env);
       if (url.pathname === '/api/remove') return await handleRemove(request, env);
+      if (url.pathname === '/api/renotify') return await handleRenotify(request, env);
     } catch (err) {
       console.error(err);
       if (url.pathname === '/api/apply') {

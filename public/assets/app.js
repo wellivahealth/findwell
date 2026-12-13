@@ -139,10 +139,10 @@
       fetch('/api/edit-link', { method: 'POST', body: fd }).then(function (r) { return r.json(); }).then(function (d) {
         send.disabled = false;
         if (d.ok) msg.textContent = 'Sent. Check ' + d.to + ' for a link from FindWell. It works for 48 hours.';
-        else if (d.reason === 'noemail') msg.textContent = 'This listing has no email address on it, so we can’t send a link. Please write to info@findwelldirectory.com and we’ll help.';
+        else if (d.reason === 'noemail') msg.textContent = 'This listing has no email address on it, so we can’t send a link. Please write to findwelldirectory@gmail.com and we’ll help.';
         else if (d.reason === 'wait') msg.textContent = 'We sent a link a few minutes ago. Please check that email, including spam.';
-        else msg.textContent = 'Something went wrong. Please write to info@findwelldirectory.com.';
-      }).catch(function () { send.disabled = false; msg.textContent = 'Something went wrong. Please write to info@findwelldirectory.com.'; });
+        else msg.textContent = 'Something went wrong. Please write to findwelldirectory@gmail.com.';
+      }).catch(function () { send.disabled = false; msg.textContent = 'Something went wrong. Please write to findwelldirectory@gmail.com.'; });
     }
     send.addEventListener('click', function () { request(false); });
     var staffBtn = $('#upd-staff');
@@ -735,7 +735,7 @@
 
     var subject = 'Directory application \u2014 ' + val('j-practice');
     if ($('j-subject')) $('j-subject').value = subject;
-    $('join-mail').href = 'mailto:info@findwelldirectory.com?subject=' +
+    $('join-mail').href = 'mailto:findwelldirectory@gmail.com?subject=' +
       encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
 
     var done = $('join-done'), title = $('join-done-title'),
@@ -767,6 +767,11 @@
     }).then(function (res) {
       if (btn) { btn.disabled = false; btn.textContent = 'Send my application'; }
       if (!res.ok) return res.json().catch(function () { return {}; }).then(function (d) {
+        // the server read the form and asks for something to be fixed:
+        // say what, and let them fix it, rather than sending them to email
+        if (res.status === 400 && d.error) {
+          var err = new Error(d.error); err.fixable = true; throw err;
+        }
         throw new Error(d.error || 'rejected');
       });
       title.textContent = 'Thank you for your submission.';
@@ -784,6 +789,11 @@
       if (steps.length) { showStep(1); form.hidden = true; }
     }).catch(function (err) {
       if (btn) { btn.disabled = false; btn.textContent = 'Send my application'; }
+      if (err && err.fixable) {
+        msg.textContent = err.message + ' Please correct it and press Send again.';
+        msg.scrollIntoView({ block: 'center' });
+        return;
+      }
       fallback(err && err.message && err.message !== 'rejected'
         ? err.message : 'We could not reach the server.');
     });

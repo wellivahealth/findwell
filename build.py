@@ -21,7 +21,7 @@ YEAR = 2026
 # Set FORM_ENDPOINT to "" to fall back to opening a pre-filled email instead.
 FORM_ENDPOINT = "/api/apply"
 
-CONTACT_EMAIL = "info@findwelldirectory.com"   # where every enquiry lands
+CONTACT_EMAIL = "findwelldirectory@gmail.com"   # info@ stopped delivering, Dec 2026   # where every enquiry lands
 
 SITE = "https://findwelldirectory.com"   # <- set to the domain you attach; feeds canonical, og:url, sitemap
 

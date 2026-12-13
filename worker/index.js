@@ -1158,7 +1158,7 @@ function editFormPage(rec, slug, exp, sig, note = '', staff = false) {
   };
   const sections = EDIT_SECTIONS.map(([title, fields]) =>
     `<fieldset class="ed-sec"><legend>${esc(title)}</legend><div class="grid2">${fields.map(field).join('')}${
-      !staff && fields.some((f) => f[2] === 'fixed') ? '<p class="fixed-note">To change your name or your practice name, please write to us at <a href="mailto:info@findwelldirectory.com">info@findwelldirectory.com</a>.</p>' : ''}</div></fieldset>`).join('');
+      !staff && fields.some((f) => f[2] === 'fixed') ? '<p class="fixed-note">To change your name or your practice name, please write to us at <a href="mailto:findwelldirectory@gmail.com">findwelldirectory@gmail.com</a>.</p>' : ''}</div></fieldset>`).join('');
   const cats = Object.entries(DISCIPLINE_LABELS).map(([k, label]) =>
     `<label class="check ed-cat"><input type="checkbox" name="cats" value="${k}"${(rec.categories || []).includes(k) ? ' checked' : ''}> ${esc(label)}</label>`).join('');
   return new Response(`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">

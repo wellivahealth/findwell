@@ -185,13 +185,7 @@
    "EnergyMedicine"
   ],
   "licensure": "No state licensure exists for energy medicine",
-  "verification": {
-   "what": "Credentials confirmed",
-   "source": "the National Board for Health & Wellness Coaching",
-   "date": "22 Sept 2026",
-   "by": "admin",
-   "recorded_at": "2026-09-22T18:51:16.523Z"
-  },
+  "verification": null,
   "seed": true
  },
  {
@@ -449,9 +443,7 @@
   "categories": [
    "Acupuncture",
    "TCM",
-   "Naturopathy",
-   "IntegrativeMedicine",
-   "Ayurveda"
+   "IntegrativeMedicine"
   ],
   "licensure": "Florida AP3763",
   "verification": {
@@ -1392,6 +1384,141 @@
    "Coaching"
   ],
   "licensure": "State licensed \u2014 number not provided",
+  "verification": null,
+  "seed": false
+ },
+ {
+  "slug": "sunflower-wellness-center-llc",
+  "name": "Sunflower Wellness Center LLC",
+  "person": "Dr Emily Franklin",
+  "city": "Santa Fe",
+  "state": "NM",
+  "categories": [
+   "IntegrativeMedicine",
+   "TCM",
+   "Acupuncture"
+  ],
+  "licensure": "NM 839",
+  "verification": {
+   "what": "NM 839",
+   "source": "National NPI Registry",
+   "date": "3 Dec 2026",
+   "by": "admin",
+   "recorded_at": "2026-12-03T00:06:10.784Z"
+  },
+  "seed": false
+ },
+ {
+  "slug": "a-mission-for-michael",
+  "name": "A MISSION FOR MICHAEL",
+  "person": "Andrea Moore",
+  "city": "SAN JUAN CAPISTRANO",
+  "state": "CA",
+  "categories": [
+   "Counseling"
+  ],
+  "licensure": "No state licensure exists for this discipline",
+  "verification": null,
+  "seed": false
+ },
+ {
+  "slug": "mission-prep-teen-treatment",
+  "name": "Mission Prep Teen Treatment",
+  "person": "Marissa Dvorscak",
+  "city": "BONSALL",
+  "state": "CA",
+  "categories": [
+   "Counseling"
+  ],
+  "licensure": "No state licensure exists for this discipline",
+  "verification": null,
+  "seed": false
+ },
+ {
+  "slug": "foundational-vitality-llc",
+  "name": "Foundational Vitality LLC",
+  "person": "Heather Sosa",
+  "city": "Deming",
+  "state": "NM",
+  "categories": [
+   "Coaching"
+  ],
+  "licensure": "Arizona, LAC-012295",
+  "verification": null,
+  "seed": false
+ },
+ {
+  "slug": "chirophysics",
+  "name": "Chirophysics",
+  "person": "Dr. Zach Amato",
+  "city": "Waunakee",
+  "state": "WI",
+  "categories": [
+   "Chiropractic"
+  ],
+  "licensure": "No state licensure exists for this discipline",
+  "verification": {
+   "what": "Credentials confirmed",
+   "source": "National NPI Registry",
+   "date": "7 Dec 2026",
+   "by": "admin",
+   "recorded_at": "2026-12-07T20:13:39.607Z"
+  },
+  "seed": false
+ },
+ {
+  "slug": "maine-natural-medicine",
+  "name": "Maine Natural Medicine",
+  "person": "Marly Sachsman",
+  "city": "Ellsworth",
+  "state": "ME",
+  "categories": [
+   "Coaching",
+   "Naturopathy",
+   "Homeopathy",
+   "Herbalism"
+  ],
+  "licensure": "Maine, NP544; Vermont, 099.0116133",
+  "verification": {
+   "what": "Maine, NP544",
+   "source": "National NPI Registry",
+   "date": "7 Dec 2026",
+   "by": "admin",
+   "recorded_at": "2026-12-07T20:20:22.155Z"
+  },
+  "seed": false
+ },
+ {
+  "slug": "embodied-health",
+  "name": "Embodied Health",
+  "person": "Nicole Argo-Ma",
+  "city": "Toronto",
+  "state": "ON",
+  "categories": [
+   "IntegrativeMedicine",
+   "Coaching",
+   "Herbalism"
+  ],
+  "licensure": "Ontario, 14041208",
+  "verification": {
+   "what": "Ontario, 14041208",
+   "source": "College of Nurses of Ontario",
+   "date": "7 Dec 2026",
+   "by": "admin",
+   "recorded_at": "2026-12-07T20:27:01.046Z"
+  },
+  "seed": false
+ },
+ {
+  "slug": "vega-star-healings",
+  "name": "Vega Star Healings",
+  "person": "Daniel Teague",
+  "city": "Phoenix",
+  "state": "AZ",
+  "categories": [
+   "EnergyMedicine"
+  ],
+  "licensure": "No state licensure exists for this discipline",
   "verification": null,
   "seed": false
  }

@@ -3243,5 +3243,41 @@
     "blurb": "Remote energy healing, chakra balancing, aura clearing and home energy clearing for empaths and energy-sensitive people worldwide. All work is done at a distance with communication by email. Start with a complimentary Discovery Scan.",
     "long": "Vega Star Healings was founded in 2015 by Daniel Teague, a metaphysical healer, medical medium and paranormal specialist based in Phoenix, Arizona. Daniel works remotely with empaths, energy-sensitive and highly sensitive people, their pets and their homes. Services include aura and chakra scanning, chakra clearing, alignment and balancing, cord cutting, aura and chakra implant clearing, energetic protection spheres, dream anomaly scans, home energy clearing, spirit dismissal and chakra balancing for dogs, cats and horses. All work is performed silently on an intuitive level, and all communication is by email. Sessions are scheduled Monday through Friday, Arizona time. Start with a complimentary Discovery Scan. Services are spiritual and energetic in nature, do not include medical diagnoses, and do not replace licensed medical or mental health care.",
     "verified": false
+  },
+  {
+    "slug": "sanat-venus",
+    "name": "Sanat Venus",
+    "person": "Quinn Turan",
+    "postnominals": "Shamanic Crystal Healer, Galactic Guide, and the founder of Sanat Venus",
+    "logo": "/assets/img/providers/sanat-venus.png",
+    "categories": [
+      "Coaching",
+      "EnergyMedicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA",
+    "zip": "94108",
+    "address": "",
+    "country": "United States",
+    "lat": 37.7879363,
+    "lng": -122.4075201,
+    "telehealth": true,
+    "phone": "4159490273",
+    "phone_private": false,
+    "email": "insight@sanatvenus.com",
+    "website": "https://www.sanatvenus.com/",
+    "social": [],
+    "credentials": "Life Activation Practitioner · The Modern Mystery School\r\nEnsofic Reiki Practitioner · The Modern Mystery School\r\nCrystal Healer · The Modern Mystery School\r\nIstaria Crystallis Practitioner · The Crystalline Academy\r\nPro Crystal Healer & Teacher · The Crystalline Academy\r\nMaster Healer · Galactic Healers Academy\r\nShamanic Healer · Foundation for Shamanic Studies\r\nPriestess of the Rose · Goddess Rising Mystery School\r\nSpiritual Life Coaching and Holistic Coaching · Evercoach by Mindvalley\r\nCreating Transformations and Emotional Intelligence · Transformation Academy",
+    "licensure": "No state licensure exists for this discipline",
+    "training": "Istaria Crystallis Practitioner certification · The Crystalline Academy \r\nEnsofic Reiki and Life Activation practitioner training · The Modern Mystery School \r\nShamanic training · Foundation for Shamanic Studies \r\nMaster Healer certification · Galactic Healers Academy \r\nMA in Media and Cultural Studies · University of Sussex\r\nBA in Art Management · Yildiz Teknik University",
+    "integrative_training": "",
+    "since": 2021,
+    "affiliations": "",
+    "pricing": "Insight Consult (30 min, 1:1 online): no fee\r\nCrystal Alchemy (60 min, 1:1 online): $195\r\nGalactic Crystal Chamber (90 min, 1:1 online): $220\r\nEnsofic Reiki (3-session series, 60 min each, online): $585 for the series",
+    "payments": "Credit Cards, Debit Cards, Paypal, Venmo",
+    "insurance": "Not accepted",
+    "blurb": "Sanat Venus offers 1:1 online energy healing sessions with Quinn Turan, a shamanic crystal healer based in San Francisco. Crystal Alchemy holds shadow work through soul journeying and crystalline resonance, following one repeating pattern toward its origin point. The first step is a free 30-minute Insight Consult.",
+    "long": "Some patterns return however much devoted inner work you bring to them. Shadow work turns toward one with curiosity, and asks where it began.\r\n\r\nCrystal Alchemy is a 60-minute, 1:1 online session. Quinn Turan journeys into the Akashic Chronicles on your behalf, following one repeating pattern toward its origin point, where it is met through crystalline resonance.\r\n\r\nBegin with a free 30-minute Insight Consult, a space to meet what is present.\r\n\r\nAlso offered, 1:1 online:\r\n\r\nGalactic Crystal Chamber: vessel work guided by Arcturian consciousness. One private 90-minute session, in a modality you choose: Aura Repair, Nervous System Regeneration, Hormone Harmonizer or Quantum Timeline Healing.\r\n\r\nEnsofic Reiki: a 3-session protocol from the Modern Mystery School lineage, working with the First Ray of Creation and one negative habit you name. 60 minutes each, ideally a week apart.\r\n\r\nThese complementary practices never replace care from medical and mental health professionals.",
+    "verified": false
   }
 ]

@@ -3365,5 +3365,47 @@
     "blurb": "Interventional pain management at Premier Pain Centers in Richardson, TX for back pain, neck pain, sciatica, herniated disc, spinal stenosis, arthritis and joint pain, nerve pain, fibromyalgia and chronic pain. Non-surgical, personalized treatment plans to restore mobility and daily function.",
     "long": "Dr. Rao K. Ali, MD is founder/CEO of Premier Pain Centers, a double board-certified pain physician. PM&R residency at Montefiore (2009), Interventional Spine Fellowship (2010) and Anesthesia-based Pain Medicine Fellowship (2011) at Case Western. Procedures include epidural injections, nerve blocks, radiofrequency ablation and spinal cord stimulation. Premier Pain Centers Richardson: 2071 N Collins Blvd, Richardson, TX 75080, phone 469-562-4188, fax 469-562-4166, hours Monday-Friday 9:00 AM-5:00 PM, Saturday-Sunday closed. Other North Texas locations: Allen, Plano, Rowlett, Mesquite, Waxahachie, Desoto, Gun Barrel City and Kaufman. Website: mypremierpain.com",
     "verified": false
+  },
+  {
+    "slug": "balance-naturopathic-acupuncture",
+    "name": "Balance Naturopathic & Acupuncture",
+    "person": "Meng Xiong",
+    "postnominals": "ND, LAc",
+    "logo": "/assets/img/providers/balance-naturopathic-acupuncture.png",
+    "categories": [
+      "Coaching",
+      "Naturopathy",
+      "Acupuncture"
+    ],
+    "city": "Mooresville",
+    "state": "NC",
+    "zip": "28269",
+    "address": "736 Brawley School Rd, Mooresville, NC 28269",
+    "country": "United States",
+    "lat": 35.580355392093,
+    "lng": -80.88234269418,
+    "telehealth": false,
+    "phone": "2539930931",
+    "phone_private": true,
+    "email": "balancendlac@gmail.com",
+    "website": "balancendlac@gmail.com",
+    "social": [
+      "https://www.facebook.com/BalanceNDLAc/",
+      "https://www.instagram.com/BalanceNDLAc/",
+      "https://www.youtube.com/@balancendlac",
+      "https://www.tiktok.com/@balancendlac"
+    ],
+    "credentials": "NCCAOM",
+    "licensure": "LAC-2116",
+    "training": "Bastyr University with Doctorate of Naturopathic Medicine and Master of Acupuncture and Oriental Medicine.",
+    "integrative_training": "",
+    "since": 2021,
+    "affiliations": "",
+    "pricing": "Initial Visit $200, Follow up $90, 20% Discount of Package of 6 and 25% on Package of 10 or more.",
+    "payments": "Cash, Credit Cards, Debit Cards, HSA/FSA",
+    "insurance": "Not accepted",
+    "blurb": "Balance Naturopathic & Acupuncture in Mooresville, NC provides personalized, drug-free pain management and integrative holistic care led by Dr. Meng Xiong, ND, LAc. We combine acupuncture, cupping, gua sha, custom herbal formulas, and clinical nutrition to treat chronic and acute pain, women’s health and fertility, digestive disorders, stress, and cancer treatment side effects. We accept VA Community Care referrals, Medicare for chronic low back pain, and HSA/FSA cards.",
+    "long": "Led by Dr. Meng Xiong, ND, LAc, Balance Naturopathic & Acupuncture offers personalized, evidence-informed care for patients in Mooresville and the Lake Norman area. Certified by the National Certification Board for Acupuncture & Herbal Medicine (NCBAHM) and in Acupuncture for Oncology Support, Dr. Xiong blends traditional acupuncture, electro-acupuncture, cupping, and gua sha with naturopathic medicine, botanical formulas, and clinical nutrition to address the root causes of health concerns.\r\nOur clinic specializes in drug-free pain relief (back, neck, shoulder, joint, headache, and nerve pain), women’s health and fertility support (natural conception, IUI/IVF, PCOS, and menopause), digestive and gastrointestinal health (IBS, GERD, bloating), stress and sleep imbalances, and side-effect relief during cancer treatment. We accept VA Community Care referrals, Medicare for chronic low back pain, and HSA/FSA payments.",
+    "verified": false
   }
 ]

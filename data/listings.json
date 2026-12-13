@@ -3330,5 +3330,40 @@
     "blurb": "Theta Shift™ is a virtual clinical hypnotherapy practice. I am Samantha Thompson, a Registered Clinical Hypnotherapist (RCH) with a BSc (Honours) in Medical Sciences and have an extensive academic background in health sciences. My services offer client's with personalized, trauma-informed and evidence-informed care, and go beyond traditional hypnotherapy sessions. Clients receive supplementary resources, including a complimentary welcome package, guided audio library, digital integration tools and comprehensive educational handbooks to support their continued progress. Areas of clinical focus include emotional regulation and stress, perinatal care, neuro-somatic pain, medical procedure preparation and recovery, cancer support, and palliative and hospice care.",
     "long": "Theta Shift™ is a virtual clinical hypnotherapy practice. I am Samantha Thompson, a Registered Clinical Hypnotherapist (RCH) with a Bachelor of Science (Honours) in Medical Sciences, an extensive background in health sciences and over 100 hours of supervised clinical hypnotherapy training.\r\n\r\nMy practice provides personalized, trauma-informed and evidence-informed care grounded in medical sciences, neuroscience and mind–body health. Areas of clinical focus include emotional regulation and stress, perinatal care, neuro-somatic pain, medical procedure preparation and recovery, cancer support, and palliative and hospice care.\r\n\r\nWhat distinguishes Theta Shift™ is its commitment to supporting clients beyond the traditional hypnotherapy session. Clients receive a complimentary welcome package, access to a guided audio library, digital integration tools and comprehensive educational handbooks developed to encourage continued progress, self-understanding and empowerment.\r\n\r\nAll services are delivered virtually through a secure platform, providing compassionate, accessible and confidential adjunctive care.\r\n\r\nTheta Shift™ — Clinical by Nature. Grounded by Science.",
     "verified": false
+  },
+  {
+    "slug": "premier-pain-centers",
+    "name": "Premier Pain Centers",
+    "person": "Rao Ali",
+    "postnominals": "MD",
+    "logo": "/assets/img/providers/premier-pain-centers.jpg",
+    "categories": [
+      "IntegrativeMedicine"
+    ],
+    "city": "Richardson",
+    "state": "TX",
+    "zip": "75080",
+    "address": "2071 N Collins Blvd, Richardson, TX 75080",
+    "country": "United States",
+    "lat": 32.977194295701,
+    "lng": -96.721654949065,
+    "telehealth": false,
+    "phone": "469-562-4188",
+    "phone_private": false,
+    "email": "thepremierpain@gmail.com",
+    "website": "https://www.mypremierpain.com/meet-our-team/rao-k-ali/",
+    "social": [],
+    "credentials": "Double board-certified pain physician (Physical Medicine & Rehabilitation / Pain Medicine), MD",
+    "licensure": "State licensed — number not provided",
+    "training": "MD. Physical Medicine & Rehabilitation (PM&R) residency at Montefiore (2009). Interventional Spine Fellowship (2010) and Anesthesia-based Pain Medicine Fellowship (2011) at Case Western.",
+    "integrative_training": "",
+    "since": 2011,
+    "affiliations": "",
+    "pricing": "Varies by service and insurance coverage; contact 469-562-4188 for current pricing. Most major insurance accepted except Medicaid.",
+    "payments": "Insurance, Credit Cards, Debit Cards",
+    "insurance": "Accepted — verify your plan with the practice",
+    "blurb": "Interventional pain management at Premier Pain Centers in Richardson, TX for back pain, neck pain, sciatica, herniated disc, spinal stenosis, arthritis and joint pain, nerve pain, fibromyalgia and chronic pain. Non-surgical, personalized treatment plans to restore mobility and daily function.",
+    "long": "Dr. Rao K. Ali, MD is founder/CEO of Premier Pain Centers, a double board-certified pain physician. PM&R residency at Montefiore (2009), Interventional Spine Fellowship (2010) and Anesthesia-based Pain Medicine Fellowship (2011) at Case Western. Procedures include epidural injections, nerve blocks, radiofrequency ablation and spinal cord stimulation. Premier Pain Centers Richardson: 2071 N Collins Blvd, Richardson, TX 75080, phone 469-562-4188, fax 469-562-4166, hours Monday-Friday 9:00 AM-5:00 PM, Saturday-Sunday closed. Other North Texas locations: Allen, Plano, Rowlett, Mesquite, Waxahachie, Desoto, Gun Barrel City and Kaufman. Website: mypremierpain.com",
+    "verified": false
   }
 ]

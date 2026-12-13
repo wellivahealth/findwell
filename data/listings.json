@@ -3407,5 +3407,47 @@
     "blurb": "Balance Naturopathic & Acupuncture in Mooresville, NC provides personalized, drug-free pain management and integrative holistic care led by Dr. Meng Xiong, ND, LAc. We combine acupuncture, cupping, gua sha, custom herbal formulas, and clinical nutrition to treat chronic and acute pain, women’s health and fertility, digestive disorders, stress, and cancer treatment side effects. We accept VA Community Care referrals, Medicare for chronic low back pain, and HSA/FSA cards.",
     "long": "Led by Dr. Meng Xiong, ND, LAc, Balance Naturopathic & Acupuncture offers personalized, evidence-informed care for patients in Mooresville and the Lake Norman area. Certified by the National Certification Board for Acupuncture & Herbal Medicine (NCBAHM) and in Acupuncture for Oncology Support, Dr. Xiong blends traditional acupuncture, electro-acupuncture, cupping, and gua sha with naturopathic medicine, botanical formulas, and clinical nutrition to address the root causes of health concerns.\r\nOur clinic specializes in drug-free pain relief (back, neck, shoulder, joint, headache, and nerve pain), women’s health and fertility support (natural conception, IUI/IVF, PCOS, and menopause), digestive and gastrointestinal health (IBS, GERD, bloating), stress and sleep imbalances, and side-effect relief during cancer treatment. We accept VA Community Care referrals, Medicare for chronic low back pain, and HSA/FSA payments.",
     "verified": false
+  },
+  {
+    "slug": "be-well-365",
+    "name": "Be Well 365",
+    "person": "Elizabeth Busk",
+    "postnominals": "",
+    "logo": "/assets/img/providers/be-well-365.png",
+    "categories": [
+      "Nutrition",
+      "Coaching",
+      "EnergyMedicine",
+      "Counseling"
+    ],
+    "city": "Woodland",
+    "state": "MI",
+    "zip": "48897",
+    "address": "",
+    "country": "United States",
+    "lat": 42.7267014,
+    "lng": -85.1336129,
+    "telehealth": true,
+    "phone": "2603186760",
+    "phone_private": true,
+    "email": "elizabeth@bewell365.live",
+    "website": "https://www.bewell365.live",
+    "social": [
+      "https://www.instagram.com/ejbusk.bewell365",
+      "https://www.facebook.com/bewell365wellness",
+      "https://www.linkedin.com/in/ebusk?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+    ],
+    "credentials": "Masters Certificate in Holistic Healthcare from Western Michigan University.\r\nMasters in Social Foundations of Education, Eastern Michigan University\r\nOrdained Minister",
+    "licensure": "No state licensure exists for this discipline",
+    "training": "Holistic Health Education\r\nSocial Work\r\nMental Health Case Management\r\nChurch Ministry\r\nPastoral Counseling\r\nDeliverance and Trauma Healing",
+    "integrative_training": "Member of Salt Light Fellowship, overseen by Leland Stillman, MD",
+    "since": 2006,
+    "affiliations": "",
+    "pricing": "Complimentary 25-minute discovery consultation. Personalized 90-day wellness coaching programs range from $597 to $997 and include functional wellness assessments, private coaching appointments, individualized wellness strategies, and ongoing accountability. My practice focuses on comprehensive wellness programs rather than standalone appointments to support meaningful, sustainable results.",
+    "payments": "Cash, Credit Cards, Debit Cards, Paypal, Venmo",
+    "insurance": "Not accepted",
+    "blurb": "Be Well 365 offers personalized, holistic wellness coaching that nurtures the whole person—spirit, soul, and body. Through integrative health education, lifestyle strategies, emotional wellness support, natural therapies, and faith-based principles, we empower individuals to restore balance, optimize their well-being, and live life to the fullest.",
+    "long": "At Be Well 365, I believe true wellness encompasses the whole person—spirit, soul, and body. As a Certified Holistic Healthcare Practitioner and wellness coach, I help individuals identify underlying factors that may be affecting their health and develop personalized strategies to support lasting well-being.\r\n\r\nMy integrative approach combines holistic health education, nutritional guidance, natural therapies, lifestyle optimization, emotional wellness, stress management, and spiritual well-being. I am passionate about helping individuals navigate challenges such as fatigue, sleep disturbances, hormonal imbalances, chronic stress, autoimmune dysfunction, and the effects of unresolved emotional experiences.\r\n\r\nRather than focusing solely on symptoms, I empower clients with the knowledge, tools, and ongoing support needed to make informed decisions about their health.  I am a faith-centered coach, and my practice incorporates Christian principles.\r\n\r\nThrough compassionate, personalized coaching, my mission is to help you restore balance, build resilience, and experience a healthier, more vibrant, and fulfilling life.",
+    "verified": false
   }
 ]

@@ -2841,7 +2841,14 @@
     "insurance": "Accepted — verify your plan with the practice",
     "blurb": "Alisha offers 1:1 nutrition counseling, family nutrition counseling, workshops and webinars. She specializes in GI health, nutrition for mental health, and sports nutrition. She is based in Alexandria VA and practices remotely across DC, VA and MD.",
     "long": "The main force behind Fueled and Fed Nutrition is a deep desire to help you fuel your long-term performance, nutrition, and lifestyle goals through sustainable changes to your diet. We believe in client-driven care and will partner with you to determine a comprehensive plan based on your goals, lifestyle, and health status. Whether you’re looking for nutritious recipes or you need professional guidance in order to address a specific health issue, our nutritionists are ready to help you reach your dietary goals.",
-    "verified": false
+    "verified": false,
+    "verification": {
+      "what": "DX4576 (Maryland), NU200000224 (Washington, DC)",
+      "source": "the Commission on Dietetic Registration, for RD or RDN",
+      "date": "13 Dec 2026",
+      "by": "admin",
+      "recorded_at": "2026-12-13T17:32:59.847Z"
+    }
   },
   {
     "slug": "thrive-health-wellness",

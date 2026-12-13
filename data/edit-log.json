@@ -202,5 +202,17 @@
     "email": "",
     "recheck": false,
     "by": "practitioner"
+  },
+  {
+    "slug": "wholistic-medical-group",
+    "name": "Wholistic Medical Group",
+    "at": "2026-12-13T17:17:33.169Z",
+    "changed": [
+      "categories"
+    ],
+    "added": [],
+    "email": "",
+    "recheck": false,
+    "by": "staff"
   }
 ]

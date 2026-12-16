@@ -1,0 +1,43 @@
+{
+  "first": "Tammy",
+  "last": "Bowers",
+  "post": "DNP, FNP-BC, FMP-C, CPN, CNE",
+  "practice": "United Medical",
+  "email": "info@umedical.co",
+  "phone": "301-888-0578",
+  "phonePrivate": false,
+  "website": "https://umedical.co/functional-medicine-maryland/",
+  "social": "",
+  "physical": "Yes",
+  "country": "United States",
+  "addr1": "339 East Antietam Street",
+  "addr2": "Suite 4",
+  "city": "Hagerstown",
+  "state": "MD",
+  "zip": "21740",
+  "scope": [
+    "Integrative / Functional Medicine (MD, DO, NP, PA, RN)"
+  ],
+  "short": "United Medical offers functional medicine consultations in Hagerstown, Maryland, led by Tammy Bowers, DNP, FNP-BC, FMP-C, CPN, CNE. In-person visits are available at our Hagerstown office, with telemedicine for eligible patients in Maryland.",
+  "licensed": "Yes",
+  "license": "Maryland CRNP–Family, R111630",
+  "certs": "DNP, FNP-BC, FMP-C, CPN, CNE. Member, American Association of Nurse Practitioners and Nurse Practitioner Association of Maryland.",
+  "years": "5+ years as a family nurse practitioner",
+  "training": "Doctor of Nursing Practice and board-certified family nurse practitioner. Clinical experience spans primary care, urgent care, and acute care.",
+  "integrative": "Functional Medicine Practitioner–Certified (FMP-C), The Elite Nurse Practitioner.",
+  "payments": [
+    "Credit Cards"
+  ],
+  "pricing": "Contact United Medical for current consultation and follow-up fees. Lab testing is billed separately. Please confirm any insurance coverage with the office before booking.",
+  "telehealth": "Yes",
+  "long": "Tammy Bowers is a board-certified family nurse practitioner and leads clinical care at United Medical. She earned the Functional Medicine Practitioner–Certified (FMP-C) credential through The Elite Nurse Practitioner. A first visit includes a review of your concerns, health history and goals. Your clinician determines which lab tests, if any, are appropriate, and lab testing is billed separately. Visit our Functional Medicine page for first-visit information and online scheduling.",
+  "size": "Independent Hagerstown practice with plans to add practitioners over time.",
+  "openins": "No",
+  "ehr": "Yes",
+  "attestation": "Agreed",
+  "referred_by": "",
+  "honeypot": "",
+  "address": "339 East Antietam Street, Suite 4, Hagerstown, MD 21740",
+  "logo_note": "no file field received",
+  "received_at": "2026-12-16T22:16:03.273Z"
+}

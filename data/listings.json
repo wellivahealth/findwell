@@ -3734,5 +3734,44 @@
       "by": "admin",
       "recorded_at": "2026-12-16T03:51:09.746Z"
     }
+  },
+  {
+    "slug": "everybodys-chiropractic-center",
+    "name": "Everybody's Chiropractic Center",
+    "person": "Daniel Klein",
+    "postnominals": "DC",
+    "logo": "/assets/img/providers/everybodys-chiropractic-center.jpg",
+    "categories": [
+      "Chiropractic"
+    ],
+    "city": "Upper Darby",
+    "state": "PA",
+    "zip": "19082",
+    "address": "115 E Township Line Rd, Upper Darby, PA 19082",
+    "country": "United States",
+    "lat": 39.9747673,
+    "lng": -75.2808065,
+    "telehealth": false,
+    "phone": "6107891800",
+    "phone_private": false,
+    "email": "admin@everybodyschiropractic.com",
+    "website": "https://everybodyschiropractic.com",
+    "social": [
+      "https://www.linkedin.com/in/dr-dan-klein/",
+      "https://www.facebook.com/Everybodys.Chiropractic.Center",
+      "https://www.instagram.com/everybodyschiropracticcenter/"
+    ],
+    "credentials": "Doctor of Chiropractic (DC), Life University, 1995. Pennsylvania Licensed Chiropractor. Certified SoftWave Therapy Provider.",
+    "licensure": "DC006034L",
+    "training": "Doctor of Chiropractic (DC), Life University, Marietta, Georgia, graduated in 1995. More than 30 years of clinical experience in chiropractic care, spinal rehabilitation, nonsurgical spinal decompression and conservative musculoskeletal care. Certified SoftWave Therapy Provider.",
+    "integrative_training": "",
+    "since": 1995,
+    "affiliations": "",
+    "pricing": "We are a self-pay practice offering complimentary chiropractic consultations and a $49 initial chiropractic examination. New SoftWave patients receive a consultation, examination and first treatment for $49. Follow-up treatment fees and care packages vary depending on the patient's individual needs and recommended treatment plan.",
+    "payments": "Cash, Checks, Credit Cards, Debit Cards, HSA/FSA",
+    "insurance": "Not accepted",
+    "blurb": "Everybody’s Chiropractic Center has served Upper Darby, Delaware County, the Main Line and surrounding Philadelphia communities for over 30 years. Led by Dr. Daniel Klein, our practice offers chiropractic care, SoftWave therapy, nonsurgical spinal decompression, Class IV laser therapy and rehabilitation for back pain, neck pain, sciatica, disc injuries, joint pain, sports injuries, automobile accidents and work-related injuries. We provide personalized, nonsurgical care in a welcoming environment with English- and Spanish-speaking staff.",
+    "long": "Everybody’s Chiropractic Center is a well-established chiropractic and nonsurgical rehabilitation practice serving Upper Darby, Delaware County, the Main Line and surrounding Philadelphia communities for over 30 years. Led by Dr. Daniel Klein, our practice offers personalized chiropractic care, SoftWave therapy, nonsurgical spinal decompression, Class IV laser therapy, radial pressure wave therapy, therapeutic traction and rehabilitation for patients experiencing back pain, neck pain, sciatica, herniated discs, headaches, shoulder pain, knee pain, sports injuries, automobile accident injuries and work-related injuries. Our approach combines thorough examinations, individualized treatment plans and advanced therapeutic technology to help patients reduce pain, improve mobility, restore function and enhance their quality of life, with English- and Spanish-speaking staff providing care in a welcoming, patient-centered environment.",
+    "verified": false
   }
 ]

@@ -3608,5 +3608,40 @@
     "blurb": "Online Longevity & Fitness Coaching for Adults 50+\r\n\r\nWhat do you want to keep doing at 50, 60, and beyond? I’m Michael “The Prince Dracula” D. Mocioiu, MSc. I help adults build a daily routine around their goals for strength, stamina, sleep, and healthy aging.\r\n\r\nEssentials · $199 USD one time\r\nTwo private 45-minute video calls and up to one month of email coaching.\r\n\r\nExplore Dracula Pro Longevity\r\nhttps://maestroworldview.com/prolongevity/\r\n\r\nMessage The Prince Dracula on Pingglo\r\nhttps://pingglo.com/",
     "long": "Dracula Pro Longevity offers online healthy-aging and lifestyle coaching for adults who want to stay strong, active, and independent as they age. Founder Michael “The Prince Dracula” D. Mocioiu, MSc, developed the Mocioiu Pro Longevity Method after more than five years of practicing the habits he teaches and tracking his own biomarkers.\r\n\r\nIn private video consultations, we start with what you want to keep doing as you age, review your current habits, and build a routine that fits your daily life. Coaching covers nutrition, targeted exercise, sleep and recovery, and ways to track your progress. Email follow-up is available through selected programs. Coaching is educational and complements care from your healthcare team.",
     "verified": false
+  },
+  {
+    "slug": "tayakayo",
+    "name": "TAYAKAYO",
+    "person": "Trisha Lee",
+    "postnominals": "",
+    "logo": "/assets/img/providers/tayakayo.png",
+    "categories": [
+      "EnergyMedicine"
+    ],
+    "city": "Tampa",
+    "state": "FL",
+    "zip": "33619",
+    "address": "",
+    "country": "United States",
+    "lat": 27.9495104,
+    "lng": -82.4577068,
+    "telehealth": true,
+    "phone": "18134851673",
+    "phone_private": false,
+    "email": "TAYAKAYO@proton.me",
+    "website": "https://sites.google.com/view/tayakayo/home",
+    "social": [],
+    "credentials": "—",
+    "licensure": "No state licensure exists for this discipline",
+    "training": "Healing Today",
+    "integrative_training": "",
+    "since": 2021,
+    "affiliations": "",
+    "pricing": "Session Type\tDuration\tRecommended Price\tWhat to Include\r\nInitial Supreme Fire Alignment (First Visit)\t75 mins\t$99 (Introductory rate)\t15-min energetic intake & intention mapping + 60-min custom multi-modality healing session\r\nFollow-Up Alignment Session\t60 mins\t$85\tBrief check-in + 50-min targeted energy clearing & balancing\r\nExpress Energy Reset (Distance Only)\t30 mins\t$45\tQuick aura clearing, Violet Flame transmutation, or midday reset",
+    "payments": "Paypal, Cash, Debit Cards",
+    "insurance": "Not accepted",
+    "blurb": "As a Reiki Master certified across six sacred modalities—G-Tummo Sacred Fire, Usui Reiki, Holy Fire®, Shamballa, Sekhem, and the Violet Flame of St. Germain—I offer personalized distant energy healing sessions. Each session is intuitively blended to restore balance, clear stagnant energy, and support your specific needs.",
+    "long": "At TAYAKAYO, every session draws from the sacred foundation woven into our name—bringing together TA (Supreme Balance), YA (Divine Breath), KA (Sacred Fire), and YO (Vital Presence). Together, these elements create a unified path of energetic renewal: clearing stagnant weight, restoring inner harmony, and awakening your natural life force.",
+    "verified": false
   }
 ]

@@ -3643,5 +3643,44 @@
     "blurb": "As a Reiki Master certified across six sacred modalities—G-Tummo Sacred Fire, Usui Reiki, Holy Fire®, Shamballa, Sekhem, and the Violet Flame of St. Germain—I offer personalized distant energy healing sessions. Each session is intuitively blended to restore balance, clear stagnant energy, and support your specific needs.",
     "long": "At TAYAKAYO, every session draws from the sacred foundation woven into our name—bringing together TA (Supreme Balance), YA (Divine Breath), KA (Sacred Fire), and YO (Vital Presence). Together, these elements create a unified path of energetic renewal: clearing stagnant weight, restoring inner harmony, and awakening your natural life force.",
     "verified": false
+  },
+  {
+    "slug": "root-to-remedy-wellness",
+    "name": "Root to Remedy Wellness",
+    "person": "Leigh-Anne DiOrio",
+    "postnominals": "APRN, MSN, FNP-C",
+    "logo": "/assets/img/providers/root-to-remedy-wellness.png",
+    "categories": [
+      "IntegrativeMedicine",
+      "Coaching"
+    ],
+    "city": "Orchard Park",
+    "state": "NY",
+    "zip": "14127",
+    "address": "6510 Milestrip rd, Orchard Park, NY 14127",
+    "country": "United States",
+    "lat": 42.789061139215,
+    "lng": -78.750400540048,
+    "telehealth": true,
+    "phone": "631-291-1364",
+    "phone_private": true,
+    "email": "leighanne@roottoremedywellness.com",
+    "website": "https://www.roottoremedywellness.com/",
+    "social": [
+      "https://www.facebook.com/people/Leigh-Anne-DiOrio-FNP-BC/61587547058222/",
+      "https://www.instagram.com/root.to.remedy.wellness?igsh=MXBmc3QxaTRibnlncQ%3D%3D&utm_source=qr"
+    ],
+    "credentials": "AANP (FNP-C)",
+    "licensure": "New York 347945",
+    "training": "Family Nurse Practitioner Program, D'Youville College",
+    "integrative_training": "",
+    "since": 2021,
+    "affiliations": "",
+    "pricing": "Initial visit, follow-ups, comprehensive visits",
+    "payments": "Cash, Credit Cards, Debit Cards, HSA/FSA, Venmo",
+    "insurance": "Not accepted",
+    "blurb": "Root to Remedy Wellness is an integrative nurse practitioner practice founded by Leigh-Anne DiOrio, a board-certified Family Nurse Practitioner. She blends conventional care with functional medicine principles to support overall wellness and prevention and help patients explore what may be contributing to their symptoms. Virtual visits are available across New York State, with in-person visits by request in Orchard Park.",
+    "long": "At Root to Remedy Wellness, Leigh-Anne DiOrio, FNP-C, takes time to understand your health history, daily routines, and what you’d like to improve. She works with patients who want to take a proactive approach to their health as well as those navigating concerns such as fatigue, digestive issues, sleep difficulties, or changes in hormone or metabolic health, & more.\r\n\r\nVisits focus on exploring what may be contributing to how you feel and building a personalized plan together. Depending on your needs, that may include reviewing past lab results, ordering new bloodwork & specialty testing when appropriate, making medical recommendations, and helping you build habits that fit your daily life.\r\n\r\nVirtual visits are available across New York State, with in-person visits by request in Orchard Park. A complimentary 15-minute discovery call is available if you’d like to learn how visits work and see if the practice is a good fit.",
+    "verified": false
   }
 ]

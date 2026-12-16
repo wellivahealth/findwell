@@ -3772,6 +3772,13 @@
     "insurance": "Not accepted",
     "blurb": "Everybody’s Chiropractic Center has served Upper Darby, Delaware County, the Main Line and surrounding Philadelphia communities for over 30 years. Led by Dr. Daniel Klein, our practice offers chiropractic care, SoftWave therapy, nonsurgical spinal decompression, Class IV laser therapy and rehabilitation for back pain, neck pain, sciatica, disc injuries, joint pain, sports injuries, automobile accidents and work-related injuries. We provide personalized, nonsurgical care in a welcoming environment with English- and Spanish-speaking staff.",
     "long": "Everybody’s Chiropractic Center is a well-established chiropractic and nonsurgical rehabilitation practice serving Upper Darby, Delaware County, the Main Line and surrounding Philadelphia communities for over 30 years. Led by Dr. Daniel Klein, our practice offers personalized chiropractic care, SoftWave therapy, nonsurgical spinal decompression, Class IV laser therapy, radial pressure wave therapy, therapeutic traction and rehabilitation for patients experiencing back pain, neck pain, sciatica, herniated discs, headaches, shoulder pain, knee pain, sports injuries, automobile accident injuries and work-related injuries. Our approach combines thorough examinations, individualized treatment plans and advanced therapeutic technology to help patients reduce pain, improve mobility, restore function and enhance their quality of life, with English- and Spanish-speaking staff providing care in a welcoming, patient-centered environment.",
-    "verified": false
+    "verified": false,
+    "verification": {
+      "what": "DC006034L",
+      "source": "Pennsylvania State Board of Chiropractic",
+      "date": "16 Dec 2026",
+      "by": "admin",
+      "recorded_at": "2026-12-16T19:50:54.767Z"
+    }
   }
 ]

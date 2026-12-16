@@ -3532,5 +3532,45 @@
     "blurb": "Proudly Serving: Everett & Lynnwood, WA Positive outcomes, progressive care, and root cause resolution is an essential focus at Interactive Health Clinic. By integrating emerging science with conventional medicine, our holistic and functional medicine doctors provide cutting edge diagnostics and treatments to target optimal outcomes in proactive and active health. Our Services Include: • IV Therapy • Regenerative Medicine • Exosome Facials • Integrative Oncology • Vitamin Injection • Regenerative Injection Therapy • Biological Medicine • Cardiovascular Health • Acupuncture • Shockwave & PEMF Our caring health team is committed to providing individualized care for you as a person. Book an appointment today and optimize your health!",
     "long": "Proudly Serving: Everett & Lynnwood, WA Positive outcomes, progressive care, and root cause resolution is an essential focus at Interactive Health Clinic. By integrating emerging science with conventional medicine, our holistic and functional medicine doctors provide cutting edge diagnostics and treatments to target optimal outcomes in proactive and active health. Our Services Include: • IV Therapy • Regenerative Medicine • Exosome Facials • Integrative Oncology • Vitamin Injection • Regenerative Injection Therapy • Biological Medicine • Cardiovascular Health • Acupuncture • Shockwave & PEMF Our caring health team is committed to providing individualized care for you as a person. Book an appointment today and optimize your health!",
     "verified": false
+  },
+  {
+    "slug": "gulf-coast-neurowellness",
+    "name": "Gulf Coast Neurowellness",
+    "person": "Ashley Marks",
+    "postnominals": "IASIS Certified Practitioner",
+    "logo": "/assets/img/providers/gulf-coast-neurowellness.png",
+    "categories": [
+      "Coaching"
+    ],
+    "city": "Spanish Fort",
+    "state": "AL",
+    "zip": "36576",
+    "address": "9808 Millwood Circle, Unit C, Spanish Fort, AL 36576",
+    "country": "United States",
+    "lat": 30.671526734981,
+    "lng": -87.853027446432,
+    "telehealth": false,
+    "phone": "251-310-3700",
+    "phone_private": true,
+    "email": "office@gulfcoastneurowellness.com",
+    "website": "https://gulfcoastneurowellness.com",
+    "social": [
+      "https://www.facebook.com/GulfCoastNeuroWellness/",
+      "https://www.instagram.com/gulfcoastneurowellness",
+      "https://www.youtube.com/@gulfcoastneuro",
+      "https://www.pinterest.com/gulfcoastneurowellness/"
+    ],
+    "credentials": "—",
+    "licensure": "State licensed — number not provided",
+    "training": "IASIS Microcurrent Neurofeedback Certification",
+    "integrative_training": "",
+    "since": 2006,
+    "affiliations": "",
+    "pricing": "Session-based pricing. A free initial consultation is available. Please contact our office for current session fees and available pricing options.",
+    "payments": "Cash, Insurance, Checks, Credit Cards, Debit Cards",
+    "insurance": "Accepted — verify your plan with the practice",
+    "blurb": "Ashley Marks is an IASIS Certified Practitioner and owner of Gulf Coast Neurowellness in Baldwin County, Alabama. She provides non-invasive IASIS Microcurrent Neurofeedback sessions focused on supporting relaxation and overall well-being.",
+    "long": "I am Ashley Marks, an IASIS Certified Practitioner and owner of Gulf Coast Neurowellness. My practice specializes in IASIS Microcurrent Neurofeedback, a non-invasive, drug-free wellness approach focused on supporting relaxation and overall well-being.\r\n\r\nWe offer approximately 20-minute sessions in a comfortable and supportive environment. Our services are available to children, teens and adults, with offices in Spanish Fort and Foley, Alabama.\r\n\r\nWe also offer a free 15-minute consultation to discuss individual wellness goals, explain the neurofeedback process and help clients understand what to expect during their sessions.\r\n\r\nWebsite: https://gulfcoastneurowellness.com/",
+    "verified": false
   }
 ]

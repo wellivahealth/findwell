@@ -3449,5 +3449,47 @@
     "blurb": "Be Well 365 offers personalized, holistic wellness coaching that nurtures the whole person—spirit, soul, and body. Through integrative health education, lifestyle strategies, emotional wellness support, natural therapies, and faith-based principles, we empower individuals to restore balance, optimize their well-being, and live life to the fullest.",
     "long": "At Be Well 365, I believe true wellness encompasses the whole person—spirit, soul, and body. As a Certified Holistic Healthcare Practitioner and wellness coach, I help individuals identify underlying factors that may be affecting their health and develop personalized strategies to support lasting well-being.\r\n\r\nMy integrative approach combines holistic health education, nutritional guidance, natural therapies, lifestyle optimization, emotional wellness, stress management, and spiritual well-being. I am passionate about helping individuals navigate challenges such as fatigue, sleep disturbances, hormonal imbalances, chronic stress, autoimmune dysfunction, and the effects of unresolved emotional experiences.\r\n\r\nRather than focusing solely on symptoms, I empower clients with the knowledge, tools, and ongoing support needed to make informed decisions about their health.  I am a faith-centered coach, and my practice incorporates Christian principles.\r\n\r\nThrough compassionate, personalized coaching, my mission is to help you restore balance, build resilience, and experience a healthier, more vibrant, and fulfilling life.",
     "verified": false
+  },
+  {
+    "slug": "california-brain-spine-center",
+    "name": "California Brain & Spine Center",
+    "person": "Alireza Chizari",
+    "postnominals": "DC, DACNB",
+    "logo": "/assets/img/providers/california-brain-spine-center.png",
+    "categories": [
+      "Chiropractic"
+    ],
+    "city": "Calabasas",
+    "state": "CA",
+    "zip": "91302",
+    "address": "4768 Park Granada, Ste 107, Calabasas, CA 91302",
+    "country": "United States",
+    "lat": 34.154820144039,
+    "lng": -118.642392506189,
+    "telehealth": false,
+    "phone": "818-649-5300",
+    "phone_private": false,
+    "email": "info@californiabrainspine.com",
+    "website": "https://californiabrainspine.com/",
+    "social": [],
+    "credentials": "Diplomate of the American Chiropractic Neurology Board (DACNB)",
+    "licensure": "California DC 36634",
+    "training": "Doctor of Chiropractic (DC), Life Chiropractic College West. Training in the Gonstead technique.",
+    "integrative_training": "",
+    "since": 2023,
+    "affiliations": "",
+    "pricing": "Complimentary initial consultation. Please contact the clinic for current evaluation and care fees.",
+    "payments": "Debit Cards, Credit Cards, Checks, Cash",
+    "insurance": "Not accepted",
+    "blurb": "Dr. Alireza Chizari, DC, DACNB, leads California Brain & Spine Center in Calabasas. His practice focuses on dizziness, balance problems, and symptoms that persist after a concussion.",
+    "long": "I’m Dr. Alireza Chizari, a chiropractor board-certified in chiropractic neurology. At California Brain & Spine Center in Calabasas, I see people who experience dizziness, difficulty with balance, brain fog, or lingering symptoms after a concussion. I also work with people experiencing symptoms related to dysautonomia, including POTS.\r\n\r\nI start by asking when your symptoms occur and how they affect your daily activities. We review your history and discuss which evaluations may help us understand your concerns. I explain the findings and discuss options for care with you.\r\n\r\nOur office is on Park Granada in Calabasas. You can call the clinic or visit our website to arrange a complimentary consultation.",
+    "verified": false,
+    "verification": {
+      "what": "California license California DC 36634",
+      "source": "the California Board of Chiropractic Examiners, through the DCA licence search",
+      "date": "15 Dec 2026",
+      "by": "admin",
+      "recorded_at": "2026-12-16T02:54:48.544Z"
+    }
   }
 ]

@@ -3726,6 +3726,13 @@
     "insurance": "Not accepted",
     "blurb": "Roses & Reign offers mobile clinical massage in North Carolina by arrangement and virtual sound immersion nationwide for busy professionals, leaders and families. Explore guided relaxation, live bowls, gentle breathwork and intentional rest.",
     "long": "Founded by Shakia the Rose, Roses & Reign is a premium lifestyle wellness practice centered on intentional rest. Shakia studied clinical massage at Southeastern College and has continued training in Thai yoga and sound healing. Her approach combines deep tissue bodywork, gentle movement, breathing and sound for a restorative wellness experience. Mobile massage is available by arrangement throughout North Carolina; virtual private and group sound immersion is available nationwide. Explore services and current availability at rosesandreign.com. Earn well. Live well. Reign well.",
-    "verified": false
+    "verified": false,
+    "verification": {
+      "what": "NC LMBT #21550 (active; expires 12/31/2027)",
+      "source": "North Carolina Board of Massage Therapy & Bodywork Therapy",
+      "date": "16 Dec 2026",
+      "by": "admin",
+      "recorded_at": "2026-12-16T03:51:09.746Z"
+    }
   }
 ]

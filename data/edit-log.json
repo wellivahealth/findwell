@@ -214,5 +214,18 @@
     "email": "",
     "recheck": false,
     "by": "staff"
+  },
+  {
+    "slug": "everybodys-chiropractic-center",
+    "name": "Everybody's Chiropractic Center",
+    "at": "2026-12-17T14:05:37.497Z",
+    "changed": [
+      "blurb",
+      "long"
+    ],
+    "added": [],
+    "email": "",
+    "recheck": false,
+    "by": "practitioner"
   }
 ]

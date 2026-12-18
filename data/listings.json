@@ -3814,6 +3814,13 @@
     "insurance": "Not accepted",
     "blurb": "United Medical offers functional medicine consultations in Hagerstown, Maryland, led by Tammy Bowers, DNP, FNP-BC, FMP-C, CPN, CNE. In-person visits are available at our Hagerstown office, with telemedicine for eligible patients in Maryland.",
     "long": "Tammy Bowers is a board-certified family nurse practitioner and leads clinical care at United Medical. She earned the Functional Medicine Practitioner–Certified (FMP-C) credential through The Elite Nurse Practitioner. A first visit includes a review of your concerns, health history and goals. Your clinician determines which lab tests, if any, are appropriate, and lab testing is billed separately. Visit our Functional Medicine page for first-visit information and online scheduling.",
-    "verified": false
+    "verified": false,
+    "verification": {
+      "what": "Maryland CRNP–Family, R111630",
+      "source": "National Council of State Boards of Nursing",
+      "date": "18 Dec 2026",
+      "by": "admin",
+      "recorded_at": "2026-12-18T16:36:49.120Z"
+    }
   }
 ]

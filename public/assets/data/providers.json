@@ -469,19 +469,6 @@
   "seed": false
  },
  {
-  "slug": "atlanta-mens-clinic",
-  "name": "Atlanta Men's Clinic",
-  "person": "Atlanta Men's Clinic",
-  "city": "Suwanee",
-  "state": "GA",
-  "categories": [
-   "Chiropractic"
-  ],
-  "licensure": "No state licensure exists for this discipline",
-  "verification": null,
-  "seed": false
- },
- {
   "slug": "spectrum-wellcare",
   "name": "Spectrum WellCare",
   "person": "Ajay Purohit",
@@ -779,7 +766,13 @@
    "Coaching"
   ],
   "licensure": "Maryland DX5327; Pennsylvania DN009331; Illinois 164.025294; North Carolina NU000042",
-  "verification": null,
+  "verification": {
+   "what": "Maryland DX5327; Pennsylvania DN009331; Illinois 164.025294; North Carolina NU000042",
+   "source": "the Commission on Dietetic Registration, for RD or RDN",
+   "date": "13 Dec 2026",
+   "by": "admin",
+   "recorded_at": "2026-12-13T17:35:32.145Z"
+  },
   "seed": false
  },
  {
@@ -1352,7 +1345,13 @@
    "Nutrition"
   ],
   "licensure": "DX4576 (Maryland), NU200000224 (Washington, DC)",
-  "verification": null,
+  "verification": {
+   "what": "DX4576 (Maryland), NU200000224 (Washington, DC)",
+   "source": "the Commission on Dietetic Registration, for RD or RDN",
+   "date": "13 Dec 2026",
+   "by": "admin",
+   "recorded_at": "2026-12-13T17:32:59.847Z"
+  },
   "seed": false
  },
  {
@@ -1520,6 +1519,231 @@
   ],
   "licensure": "No state licensure exists for this discipline",
   "verification": null,
+  "seed": false
+ },
+ {
+  "slug": "sanat-venus",
+  "name": "Sanat Venus",
+  "person": "Quinn Turan",
+  "city": "San Francisco",
+  "state": "CA",
+  "categories": [
+   "Coaching",
+   "EnergyMedicine"
+  ],
+  "licensure": "No state licensure exists for this discipline",
+  "verification": null,
+  "seed": false
+ },
+ {
+  "slug": "theta-shift",
+  "name": "Theta Shift",
+  "person": "Samantha Thompson",
+  "city": "Vancouver",
+  "state": "BC",
+  "categories": [
+   "Coaching",
+   "Counseling",
+   "Bodywork"
+  ],
+  "licensure": "No state licensure exists for this discipline",
+  "verification": null,
+  "seed": false
+ },
+ {
+  "slug": "premier-pain-centers",
+  "name": "Premier Pain Centers",
+  "person": "Rao Ali",
+  "city": "Richardson",
+  "state": "TX",
+  "categories": [
+   "IntegrativeMedicine"
+  ],
+  "licensure": "State licensed \u2014 number not provided",
+  "verification": null,
+  "seed": false
+ },
+ {
+  "slug": "balance-naturopathic-acupuncture",
+  "name": "Balance Naturopathic & Acupuncture",
+  "person": "Meng Xiong",
+  "city": "Mooresville",
+  "state": "NC",
+  "categories": [
+   "Coaching",
+   "Naturopathy",
+   "Acupuncture"
+  ],
+  "licensure": "LAC-2116",
+  "verification": null,
+  "seed": false
+ },
+ {
+  "slug": "be-well-365",
+  "name": "Be Well 365",
+  "person": "Elizabeth Busk",
+  "city": "Woodland",
+  "state": "MI",
+  "categories": [
+   "Nutrition",
+   "Coaching",
+   "EnergyMedicine",
+   "Counseling"
+  ],
+  "licensure": "No state licensure exists for this discipline",
+  "verification": null,
+  "seed": false
+ },
+ {
+  "slug": "california-brain-spine-center",
+  "name": "California Brain & Spine Center",
+  "person": "Alireza Chizari",
+  "city": "Calabasas",
+  "state": "CA",
+  "categories": [
+   "Chiropractic"
+  ],
+  "licensure": "California DC 36634",
+  "verification": {
+   "what": "California license California DC 36634",
+   "source": "the California Board of Chiropractic Examiners, through the DCA licence search",
+   "date": "15 Dec 2026",
+   "by": "admin",
+   "recorded_at": "2026-12-16T02:54:48.544Z"
+  },
+  "seed": false
+ },
+ {
+  "slug": "interactive-health-clinic",
+  "name": "Interactive Health Clinic",
+  "person": "Audrey Cochran",
+  "city": "Lynnwood",
+  "state": "WA",
+  "categories": [
+   "IntegrativeMedicine",
+   "Coaching",
+   "Naturopathy"
+  ],
+  "licensure": "No state licensure exists for this discipline",
+  "verification": null,
+  "seed": false
+ },
+ {
+  "slug": "gulf-coast-neurowellness",
+  "name": "Gulf Coast Neurowellness",
+  "person": "Ashley Marks",
+  "city": "Spanish Fort",
+  "state": "AL",
+  "categories": [
+   "Coaching"
+  ],
+  "licensure": "State licensed \u2014 number not provided",
+  "verification": null,
+  "seed": false
+ },
+ {
+  "slug": "dracula-pro-longevity",
+  "name": "Dracula Pro Longevity",
+  "person": "Doru Mocioiu",
+  "city": "Toronto",
+  "state": "ON",
+  "categories": [
+   "Nutrition",
+   "Coaching"
+  ],
+  "licensure": "No state licensure exists for this discipline",
+  "verification": null,
+  "seed": false
+ },
+ {
+  "slug": "tayakayo",
+  "name": "TAYAKAYO",
+  "person": "Trisha Lee",
+  "city": "Tampa",
+  "state": "FL",
+  "categories": [
+   "EnergyMedicine"
+  ],
+  "licensure": "No state licensure exists for this discipline",
+  "verification": null,
+  "seed": false
+ },
+ {
+  "slug": "root-to-remedy-wellness",
+  "name": "Root to Remedy Wellness",
+  "person": "Leigh-Anne DiOrio",
+  "city": "Orchard Park",
+  "state": "NY",
+  "categories": [
+   "IntegrativeMedicine",
+   "Coaching"
+  ],
+  "licensure": "New York 347945",
+  "verification": {
+   "what": "New York 347945",
+   "source": "National Council of State Boards of Nursing",
+   "date": "16 Dec 2026",
+   "by": "admin",
+   "recorded_at": "2026-12-16T03:46:55.586Z"
+  },
+  "seed": false
+ },
+ {
+  "slug": "roses-reign",
+  "name": "Roses & Reign",
+  "person": "Shakia Rose",
+  "city": "Charlotte",
+  "state": "NC",
+  "categories": [
+   "Massage",
+   "Bodywork"
+  ],
+  "licensure": "NC LMBT #21550 (active; expires 12/31/2027)",
+  "verification": {
+   "what": "NC LMBT #21550 (active; expires 12/31/2027)",
+   "source": "North Carolina Board of Massage Therapy & Bodywork Therapy",
+   "date": "16 Dec 2026",
+   "by": "admin",
+   "recorded_at": "2026-12-16T03:51:09.746Z"
+  },
+  "seed": false
+ },
+ {
+  "slug": "everybodys-chiropractic-center",
+  "name": "Everybody's Chiropractic Center",
+  "person": "Daniel Klein",
+  "city": "Upper Darby",
+  "state": "PA",
+  "categories": [
+   "Chiropractic"
+  ],
+  "licensure": "DC006034L",
+  "verification": {
+   "what": "DC006034L",
+   "source": "Pennsylvania State Board of Chiropractic",
+   "date": "16 Dec 2026",
+   "by": "admin",
+   "recorded_at": "2026-12-16T19:50:54.767Z"
+  },
+  "seed": false
+ },
+ {
+  "slug": "united-medical",
+  "name": "United Medical",
+  "person": "Tammy Bowers",
+  "city": "Hagerstown",
+  "state": "MD",
+  "categories": [
+   "IntegrativeMedicine"
+  ],
+  "licensure": "Maryland CRNP\u2013Family, R111630",
+  "verification": {
+   "what": "Maryland CRNP\u2013Family, R111630",
+   "source": "National Council of State Boards of Nursing",
+   "date": "18 Dec 2026",
+   "by": "admin",
+   "recorded_at": "2026-12-18T16:36:49.120Z"
+  },
   "seed": false
  }
 ]

@@ -3856,6 +3856,13 @@
     "insurance": "Not accepted",
     "blurb": "Wildfire Wellness is a women-focused functional medicine clinic in Marlton, NJ, led by Kathryn Farrell, FNP-BC. We specialize in women's hormone health, bioidentical hormone replacement therapy (BHRT), clinical nutrition, advanced lab testing, and personalized care for perimenopause, menopause, fatigue, weight gain, brain fog, and gut health concerns.",
     "long": "Wildfire Wellness is a women-focused functional medicine clinic in Marlton, Evesham Township, NJ, dedicated to helping women address the underlying factors contributing to their health concerns. Led by Kathryn Farrell, FNP-BC, our practice provides personalized care for hormone imbalances, perimenopause, menopause, fatigue, weight gain, brain fog, and digestive health concerns.\r\n\r\nOur services include bioidentical hormone replacement therapy (BHRT), women's hormone optimization, clinical nutrition, advanced laboratory testing, and individualized treatment plans. We combine functional medicine with evidence-informed care to support women's health and overall well-being.\r\n\r\nWildfire Wellness offers convenient telehealth appointments throughout New Jersey, Pennsylvania, Connecticut, and Florida, with limited in-person appointments at Halo Wellness Center in Marlton, NJ. Schedule a free Discovery Call to learn how our personalized approach can support your health goals.",
-    "verified": false
+    "verified": false,
+    "verification": {
+      "what": "NJ APN: 26NJ00493400",
+      "source": "National Council of State Boards of Nursing",
+      "date": "21 Dec 2026",
+      "by": "admin",
+      "recorded_at": "2026-12-21T21:43:57.237Z"
+    }
   }
 ]

@@ -3864,5 +3864,43 @@
       "by": "admin",
       "recorded_at": "2026-12-21T21:43:57.237Z"
     }
+  },
+  {
+    "slug": "rebecca-guez",
+    "name": "Rebecca Guez",
+    "person": "Rebecca Guez",
+    "postnominals": "",
+    "logo": "/assets/img/providers/rebecca-guez.png",
+    "categories": [
+      "EnergyMedicine"
+    ],
+    "city": "Delray Beach",
+    "state": "FL",
+    "zip": "33445",
+    "address": "",
+    "country": "United States",
+    "lat": 26.4614625,
+    "lng": -80.0728201,
+    "telehealth": true,
+    "phone": "5612705837",
+    "phone_private": false,
+    "email": "rebecca@rebeccaguez.com",
+    "website": "https://rebeccaguez.com",
+    "social": [
+      "https://www.facebook.com/rebeccasoul",
+      "https://www.instagram.com/rebeccaguez/"
+    ],
+    "credentials": "Conscious Parent Coaching certification (JAI)",
+    "licensure": "No state licensure exists for this discipline",
+    "training": "JAI conscious parent coaching, Akashic Records, Theta Healing and Reiki.",
+    "integrative_training": "",
+    "since": 2012,
+    "affiliations": "",
+    "pricing": "Private intuitive coaching: $250 per session, $1,125 for five sessions or $2,125 for ten sessions. Workshop and group program fees vary.",
+    "payments": "Cash, Checks, Credit Cards, Debit Cards, Paypal, Venmo, Zelle",
+    "insurance": "Not accepted",
+    "blurb": "Rebecca Guez offers intuitive coaching and spiritual guidance in Delray Beach, Florida, and online. Through private sessions, Akashic Records readings and inner child work, she helps clients recognize recurring patterns and reconnect with their intuition.",
+    "long": "You may know what you want to change and still find yourself saying yes when you mean no or second-guessing a decision you felt sure about. In a private session, we start with a situation from your life and explore the beliefs and emotions behind it.\r\n\r\nI draw on intuitive coaching, Akashic Records readings and inner child work to help you hear your own voice more clearly and choose how you want to respond. I offer private sessions online, group programs and workshops. You can also explore these themes on my podcast, Living in the Magic.",
+    "verified": false
   }
 ]

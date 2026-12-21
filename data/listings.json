@@ -3990,5 +3990,44 @@
       "by": "admin",
       "recorded_at": "2026-12-21T21:50:51.248Z"
     }
+  },
+  {
+    "slug": "creative-and-systemic-practice",
+    "name": "Creative and Systemic Practice",
+    "person": "Anaïs Brusel",
+    "postnominals": "",
+    "logo": "/assets/img/providers/creative-and-systemic-practice.jpg",
+    "categories": [
+      "Coaching",
+      "EnergyMedicine",
+      "Bodywork"
+    ],
+    "city": "Victoria",
+    "state": "BC",
+    "zip": "V8R1S1",
+    "address": "",
+    "country": "Canada",
+    "lat": 48.4283182,
+    "lng": -123.364953,
+    "telehealth": true,
+    "phone": "250-880-3462",
+    "phone_private": false,
+    "email": "contact@anaisbrusel.com",
+    "website": "http://anaisbrusel.com",
+    "social": [
+      "https://www.instagram.com/anaisbrusel/"
+    ],
+    "credentials": "Registered practitioner with Constellators International.\r\n\r\nCompleted Exploration and Advanced programs in Systemic Constellations Facilitation with Jan Hull.\r\n\r\nCompleted ACT (Alchemical Constellations Training) with Dan Cohen and Emily Blefeld from the Seeing with your heart program.",
+    "licensure": "No state licensure exists for this discipline",
+    "training": "Master's degree in Diplomacy and Development Studies, with a focus on peacebuilding, University for Peace, Costa Rica.\r\n\r\nMaster's degree in Transpersonal Psychology, with a focus on creativity and innovation namely expressive arts and experiential learning.\r\n\r\nAdditional specialist training in Systemic Constellations Facilitation, including Exploration and Advanced programs with Jan Hull, and ACT with Dan Cohen and Emily Blefeld.",
+    "integrative_training": "",
+    "since": 2024,
+    "affiliations": "",
+    "pricing": "Free 30-minute discovery conversation.\r\nIndividual online session: CAD $120 (90 minutes).\r\nIndividual in-person session in Victoria, BC: CAD $155 (90 minutes).\r\nCustom pricing for group and other individual services to explore with clients.",
+    "payments": "Cash, Credit Cards",
+    "insurance": "Not accepted",
+    "blurb": "I offer sessions in Victoria, BC, and online, combining systemic constellation work with creative exploration and body awareness to explore personal challenges, relationships, and life transitions. Through guided, creative and somatic practices, I help people uncover patterns, gain clarity, and discover new perspectives and possibilities for moving forward.",
+    "long": "I offer 1:1 and group sessions for people wishing to explore personal challenges, relationships, recurring patterns, or periods of transition. My practice combines systemic constellation work with creative exploration and body awareness, offering ways to look beyond familiar perspectives and discover new possibilities.\r\n\r\nRather than relying on conversation alone, I draw on creative approaches such as drawing, writing, movement, and spatial exploration. These practices can help bring attention to patterns and connections that may otherwise remain unseen. No artistic experience is needed.\r\n\r\nMy approach is relational, creative and intuitive, and it is grounded in systemic and transpersonal perspectives. I hold master's degrees in Diplomacy and Development Studies (Peacebuilding) and Transpersonal Psychology. Sessions are available online and in person in Victoria, BC.",
+    "verified": false
   }
 ]

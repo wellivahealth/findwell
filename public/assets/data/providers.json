@@ -587,25 +587,6 @@
   "seed": false
  },
  {
-  "slug": "happy-belly-health-san-diego",
-  "name": "Happy Belly Health San Diego",
-  "person": "Shanti Pappas",
-  "city": "San Diego",
-  "state": "CA",
-  "categories": [
-   "Coaching"
-  ],
-  "licensure": "No state licensure exists for this discipline",
-  "verification": {
-   "what": "Credentials confirmed",
-   "source": "the National Board for Health & Wellness Coaching",
-   "date": "12 Oct 2026",
-   "by": "admin",
-   "recorded_at": "2026-10-12T03:34:07.419Z"
-  },
-  "seed": false
- },
- {
   "slug": "stone-spirit-healing-arts",
   "name": "Stone Spirit Healing Arts",
   "person": "Jacinda Jackson",

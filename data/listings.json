@@ -3937,5 +3937,58 @@
     "blurb": "Christopher Scipio, RH (AHG), is a Registered Herbalist with 39 years in herbal medicine and 23 years specialising in natural herpes care. He works one to one by phone and video with people worldwide, and makes each person's remedies by hand. Your first consultation is free.",
     "long": "Christopher Scipio comes from ten generations of Caribbean herbalists and has practised herbal medicine for 39 years. Since 2003 he has specialised in helping people living with herpes, and he wrote Making Peace With Herpes, the first holistic guide to the condition written by a practising clinician. He looks at the whole person: diet, lifestyle, stress, emotional life, supplements and herbs together, not a single remedy. Many people come to him after being told there is nothing to do but wait for the next outbreak. He also helps with health concerns that don't need surgery or the emergency room. Christopher draws on Western botanical medicine, Traditional Chinese Medicine and African and Caribbean herbalism, and makes remedies by hand for each person. Consultations are by phone or video, worldwide. Your first consultation is free. To request one, use the contact form on his website.",
     "verified": false
+  },
+  {
+    "slug": "denver-sports-holistic-medicine",
+    "name": "Denver Sports & Holistic Medicine",
+    "person": "Martina Sturm",
+    "postnominals": "DACM, LAc, Dipl OM",
+    "logo": "/assets/img/providers/denver-sports-holistic-medicine.png",
+    "categories": [
+      "IntegrativeMedicine",
+      "TCM",
+      "Coaching",
+      "Acupuncture",
+      "Homeopathy",
+      "Herbalism"
+    ],
+    "city": "Denver",
+    "state": "CO",
+    "zip": "80222",
+    "address": "1580 S Dahlia St, Denver, CO 80222",
+    "country": "United States",
+    "lat": 39.687992123302,
+    "lng": -104.93162303056,
+    "telehealth": true,
+    "phone": "7204599765",
+    "phone_private": false,
+    "email": "info@denversportsandholisticmedicine.com",
+    "website": "https://denversportsandholisticmedicine.com",
+    "social": [
+      "https://www.facebook.com/drmartinasturm",
+      "https://www.instagram.com/drmartinasturm/",
+      "https://www.linkedin.com/in/drmartinasturm/",
+      "https://twitter.com/drmartinasturm",
+      "https://drmartinasturm.substack.com/"
+    ],
+    "credentials": "- Diplomate of Oriental Medicine (Dipl. OM), National Certification Commission for Acupuncture and Oriental Medicine (NCCAOM)\r\n- Quicksilver Scientific Certified Detoxification Practitioner\r\n- Quicksilver Scientific Hormone Literacy Training\r\n- Member, Independent Medical Alliance (IMA)\r\n- Additional professional training in trauma-informed acupuncture, orthopedic and sports medicine acupuncture, functional medicine, and integrative oncology",
+    "licensure": "CO  ACU.0002601",
+    "training": "- Doctorate in Acupuncture & Traditional Chinese Medicine (DACM), Pacific College of Health and Science — summa cum laude\r\n- Master of Science in Traditional Chinese Medicine, Emperor’s College — summa cum laude\r\n- Bachelor of Science in Human Physiology, UCLA — summa cum laude, with an academic emphasis in exercise science and nutrition\r\n- Postdoctoral functional medicine training through Functional Medicine University and the School of Applied Functional Medicine\r\n- Clinical residency with a physician board-certified in Internal Medicine and Integrative Medicine\r\n- Advanced clinical training in environmental illness, mold-related illness, chronic and post-infectious conditions, gut and microbiome dysfunction, hormonal and metabolic health, and integrative oncology\r\n- Specialized training in orthopedic acupuncture, sports medicine, and trauma-informed acupuncture\r\n- Emergency Medical Technician training and clinical experience at USC-County Hospital’s Emergency Department and Trauma Unit",
+    "integrative_training": "- Postdoctoral functional medicine training through Functional Medicine University and the School of Applied Functional Medicine\r\n- Clinical fellowship with Dr. Ed Carriere, MD\r\n- Advanced training in functional laboratory diagnostics, clinical nutrition, herbal medicine, and targeted nutraceutical therapy\r\n- Specialized training in environmental medicine, mold-related illness, detoxification, chronic and post-infectious conditions, gut and microbiome dysfunction, hormonal and metabolic health, and integrative oncology\r\n- Quicksilver Scientific Certified Detoxification Practitioner\r\n- Menopause Hormone Literacy and Quicksilver Hormone Replenishing System training\r\n- Integration of functional medicine with Traditional Chinese Medicine, acupuncture, and systems-based clinical care",
+    "since": 2006,
+    "affiliations": "",
+    "pricing": "- Complimentary introductory consultation (15 minutes): Free\r\n- Initial comprehensive Functional Medicine Consultation (90 minutes): $495\r\n- Acupuncture follow-up appointment: $150\r\n- Functional Medicine and Functional Medicine & Acupuncture Programs (3, 6, or 12 months): Starting at $5,700\r\n- Additional laboratory testing and specialized therapies: Pricing varies\r\n\r\nPayment plans are available for comprehensive care programs. HSA/FSA payments are accepted, and superbills are provided for eligible services.",
+    "payments": "Venmo, Zelle, HSA/FSA, Paypal, Cash, Credit Cards",
+    "insurance": "Not accepted",
+    "blurb": "Denver Sports & Holistic Medicine is a functional medicine, acupuncture, and sports medicine practice in Denver, Colorado, led by Dr. Martina Sturm, DACM, LAc, Dipl. OM, with 20 years of clinical experience. The practice integrates advanced functional laboratory testing, personalized nutrition, herbal medicine, orthopedic and trauma-informed acupuncture, and Traditional Chinese Medicine to address chronic and complex health concerns, digestive dysfunction, hormonal and metabolic health, mold-related illness, and sports injuries. Individualized care is available in Denver and through telemedicine for patients seeking recovery, resilience, improved performance, and long-term health optimization.",
+    "long": "Denver Sports & Holistic Medicine is a functional medicine, acupuncture, and sports medicine practice in Denver, Colorado, founded by Dr. Martina Sturm, DACM, LAc, Dipl. OM, a Doctor of Chinese Medicine with 20 years of clinical experience.\r\n\r\nThe practice integrates advanced functional laboratory testing, personalized nutrition, herbal medicine, targeted nutraceutical therapy, orthopedic and trauma-informed acupuncture, and Traditional Chinese Medicine.\r\n\r\nClinical specialties include chronic and complex illness, chronic fatigue, brain fog, digestive dysfunction, women's hormonal and reproductive health, thyroid disorders, metabolic dysfunction, immune dysregulation, mold-related illness, environmental toxicity, nervous system regulation, chronic pain, and sports injury recovery.\r\n\r\nIndividualized care focuses on identifying underlying contributors to persistent symptoms, restoring function, improving physical and cognitive performance, and optimizing long-term health.\r\n\r\nServices include comprehensive Functional Medicine Programs, integrated Functional Medicine & Acupuncture Programs, and focused sports medicine care. In-person and telemedicine appointments are available, along with complimentary 15-minute introductory consultations.",
+    "verified": false,
+    "verification": {
+      "what": "Colorado license CO  ACU.0002601",
+      "source": "the Colorado Medical Board, through the DORA licence lookup",
+      "date": "21 Dec 2026",
+      "by": "admin",
+      "recorded_at": "2026-12-21T21:50:51.248Z"
+    }
   }
 ]

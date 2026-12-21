@@ -3902,5 +3902,40 @@
     "blurb": "Rebecca Guez offers intuitive coaching and spiritual guidance in Delray Beach, Florida, and online. Through private sessions, Akashic Records readings and inner child work, she helps clients recognize recurring patterns and reconnect with their intuition.",
     "long": "You may know what you want to change and still find yourself saying yes when you mean no or second-guessing a decision you felt sure about. In a private session, we start with a situation from your life and explore the beliefs and emotions behind it.\r\n\r\nI draw on intuitive coaching, Akashic Records readings and inner child work to help you hear your own voice more clearly and choose how you want to respond. I offer private sessions online, group programs and workshops. You can also explore these themes on my podcast, Living in the Magic.",
     "verified": false
+  },
+  {
+    "slug": "natropractica",
+    "name": "Natropractica",
+    "person": "Christopher Scipio",
+    "postnominals": "RH (AHG)",
+    "logo": "/assets/img/providers/natropractica.jpg",
+    "categories": [
+      "Herbalism"
+    ],
+    "city": "Vancouver",
+    "state": "BC",
+    "zip": "V5R4G7",
+    "address": "",
+    "country": "Canada",
+    "lat": 49.2608724,
+    "lng": -123.113952,
+    "telehealth": true,
+    "phone": "7782448418",
+    "phone_private": true,
+    "email": "info@natropractica.com",
+    "website": "https://natropractica.com",
+    "social": [],
+    "credentials": "Registered Herbalist, American Herbalists Guild (RH, AHG)",
+    "licensure": "No state licensure exists for this discipline",
+    "training": "Western botanical medicine, Traditional Chinese Medicine, African and Caribbean herbalism, nutritional supplementation.",
+    "integrative_training": "",
+    "since": 1987,
+    "affiliations": "",
+    "pricing": "First consultation free. Six-month programme. Remedies made by hand and priced separately.",
+    "payments": "Credit Cards, Debit Cards, Paypal, Zelle",
+    "insurance": "Not accepted",
+    "blurb": "Christopher Scipio, RH (AHG), is a Registered Herbalist with 39 years in herbal medicine and 23 years specialising in natural herpes care. He works one to one by phone and video with people worldwide, and makes each person's remedies by hand. Your first consultation is free.",
+    "long": "Christopher Scipio comes from ten generations of Caribbean herbalists and has practised herbal medicine for 39 years. Since 2003 he has specialised in helping people living with herpes, and he wrote Making Peace With Herpes, the first holistic guide to the condition written by a practising clinician. He looks at the whole person: diet, lifestyle, stress, emotional life, supplements and herbs together, not a single remedy. Many people come to him after being told there is nothing to do but wait for the next outbreak. He also helps with health concerns that don't need surgery or the emergency room. Christopher draws on Western botanical medicine, Traditional Chinese Medicine and African and Caribbean herbalism, and makes remedies by hand for each person. Consultations are by phone or video, worldwide. Your first consultation is free. To request one, use the contact form on his website.",
+    "verified": false
   }
 ]

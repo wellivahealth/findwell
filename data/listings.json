@@ -4104,6 +4104,13 @@
     "insurance": "Not accepted",
     "blurb": "Axiom Body in Weatherford, TX offers massage therapy and assisted stretching to help clients move, recover, and feel better.",
     "long": "Axiom Body is a Weatherford, Texas practice offering massage therapy with Cortni LoGalbo, LMT #MT149491, and assisted stretching with Miley LoGalbo, Personal Trainer #N1490450. Hours are Tuesday through Friday 10 AM to 7 PM and Saturday 10 AM to 2 PM; closed Sunday and Monday. The practice uses Jane (Jane App) for electronic health records. Contact the practice directly at (817) 674-7546 or visit axiombody.com to learn more.",
-    "verified": false
+    "verified": false,
+    "verification": {
+      "what": "MT149491, Texas",
+      "source": "Texas Department of Licensing and Regulation",
+      "date": "22 Dec 2026",
+      "by": "admin",
+      "recorded_at": "2026-12-22T16:11:37.985Z"
+    }
   }
 ]

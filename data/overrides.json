@@ -285,5 +285,13 @@
       "IntegrativeMedicine",
       "Nutrition"
     ]
+  },
+  "balance-naturopathic-acupuncture": {
+    "website": "https://balancendlac.com/",
+    "address": "736 Brawley School Rd, Suite E, Mooresville, NC 28117",
+    "zip": "28117",
+    "state": "NC",
+    "lat": 35.580355392093,
+    "lng": -80.88234269418
   }
 }

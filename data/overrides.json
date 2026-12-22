@@ -280,6 +280,10 @@
     "long": "Our practice combines comprehensive examinations, individualized treatment plans and advanced therapeutic technology, including Class IV laser therapy, radial pressure wave therapy, therapeutic traction and rehabilitation. We care for patients experiencing back pain, neck pain, sciatica, herniated discs, headaches, shoulder pain, knee pain, sports injuries, automobile accident injuries and work-related injuries. Our approach focuses on reducing pain, improving mobility and restoring function through nonsurgical care. English- and Spanish-speaking staff are available, and chiropractic consultations are complimentary."
   },
   "wildfire-wellness": {
-    "email": "info@wildfirewellness.com"
+    "email": "info@wildfirewellness.com",
+    "categories": [
+      "IntegrativeMedicine",
+      "Nutrition"
+    ]
   }
 }

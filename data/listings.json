@@ -4070,5 +4070,40 @@
     "blurb": "Dr. Dan Williams is a board-certified osteopathic physician in Carmel, Indiana, offering osteopathic manipulative treatment (OMT), cranial osteopathy, acupuncture, and regenerative medicine (Regenexx, PRP, prolotherapy) to patients across the greater Indianapolis area.",
     "long": "Dr. Dan Williams, FAAO is a board-certified osteopathic physician serving northern Indianapolis, Carmel, Zionsville, and Fishers, Indiana. He combines a holistic, whole-body approach with traditional medicine, offering osteopathic manipulative treatment (OMT), cranial osteopathy, medical acupuncture, prolotherapy, PRP (platelet-rich plasma) therapy, and Regenexx regenerative procedures. A former Vice President of Certifying Board Services at the American Osteopathic Association, Dr. Dan treats patients of all ages - from newborns to those in their 90s - focused on treating the root cause of pain rather than just the symptoms, helping patients avoid unnecessary medication and surgery.",
     "verified": false
+  },
+  {
+    "slug": "axiom-body",
+    "name": "Axiom Body",
+    "person": "Cortni LoGalbo",
+    "postnominals": "LMT",
+    "logo": "/assets/img/providers/axiom-body.png",
+    "categories": [
+      "Massage"
+    ],
+    "city": "Weatherford",
+    "state": "TX",
+    "zip": "76086",
+    "address": "1020 Fort Worth Hwy Suite 600, Weatherford, TX 76086",
+    "country": "United States",
+    "lat": 32.758615048476,
+    "lng": -97.782202236738,
+    "telehealth": false,
+    "phone": "(817) 674-7546",
+    "phone_private": false,
+    "email": "cortni@axiombody.com",
+    "website": "https://axiombody.com",
+    "social": [],
+    "credentials": "Licensed Massage Therapist (LMT), Texas",
+    "licensure": "MT149491, Texas",
+    "training": "Champions Academy, Waco, TX — Massage Therapy",
+    "integrative_training": "",
+    "since": null,
+    "affiliations": "",
+    "pricing": "Please contact the practice for current pricing. Payment methods accepted: Cash, credit cards, Afterpay, Klarna, and Affirm.",
+    "payments": "Cash, Credit Cards",
+    "insurance": "Not accepted",
+    "blurb": "Axiom Body in Weatherford, TX offers massage therapy and assisted stretching to help clients move, recover, and feel better.",
+    "long": "Axiom Body is a Weatherford, Texas practice offering massage therapy with Cortni LoGalbo, LMT #MT149491, and assisted stretching with Miley LoGalbo, Personal Trainer #N1490450. Hours are Tuesday through Friday 10 AM to 7 PM and Saturday 10 AM to 2 PM; closed Sunday and Monday. The practice uses Jane (Jane App) for electronic health records. Contact the practice directly at (817) 674-7546 or visit axiombody.com to learn more.",
+    "verified": false
   }
 ]

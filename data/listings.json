@@ -4029,5 +4029,46 @@
     "blurb": "I offer sessions in Victoria, BC, and online, combining systemic constellation work with creative exploration and body awareness to explore personal challenges, relationships, and life transitions. Through guided, creative and somatic practices, I help people uncover patterns, gain clarity, and discover new perspectives and possibilities for moving forward.",
     "long": "I offer 1:1 and group sessions for people wishing to explore personal challenges, relationships, recurring patterns, or periods of transition. My practice combines systemic constellation work with creative exploration and body awareness, offering ways to look beyond familiar perspectives and discover new possibilities.\r\n\r\nRather than relying on conversation alone, I draw on creative approaches such as drawing, writing, movement, and spatial exploration. These practices can help bring attention to patterns and connections that may otherwise remain unseen. No artistic experience is needed.\r\n\r\nMy approach is relational, creative and intuitive, and it is grounded in systemic and transpersonal perspectives. I hold master's degrees in Diplomacy and Development Studies (Peacebuilding) and Transpersonal Psychology. Sessions are available online and in person in Victoria, BC.",
     "verified": false
+  },
+  {
+    "slug": "dr-dan-williams",
+    "name": "Dr. Dan Williams",
+    "person": "Dan Williams",
+    "postnominals": "DO, FAAO",
+    "logo": "/assets/img/providers/dr-dan-williams.png",
+    "categories": [
+      "IntegrativeMedicine",
+      "Acupuncture"
+    ],
+    "city": "Carmel",
+    "state": "IN",
+    "zip": "46032",
+    "address": "11590 N Meridian St, Suite 200, Carmel, IN 46032",
+    "country": "United States",
+    "lat": 39.956070290708,
+    "lng": -86.158002051743,
+    "telehealth": false,
+    "phone": "(317) 819-4949",
+    "phone_private": false,
+    "email": "office@drdanielwilliams.com",
+    "website": "https://www.drdanielwilliams.com/",
+    "social": [
+      "https://www.facebook.com/drdanindy",
+      "https://www.instagram.com/drdanindy/",
+      "https://www.linkedin.com/in/daniel-williams-do-faao-72a38532",
+      "https://www.youtube.com/channel/UCJQmaAJ7dCS5SQwm7-wj43g"
+    ],
+    "credentials": "Board certified in Neuromusculoskeletal Medicine / Osteopathic Manipulative Medicine (NMM/OMM). Fellow of the American Academy of Osteopathy (FAAO). Former Vice President of Certifying Board Services, American Osteopathic Association (2017).",
+    "licensure": "State licensed — number not provided",
+    "training": "Doctor of Osteopathic Medicine (DO), Oklahoma State University College of Osteopathic Medicine (2005). Assisted with NIH-funded research on osteopathic manipulation for chronic low back pain; author of several board review products.",
+    "integrative_training": "Trained in medical acupuncture, functional medicine, prolotherapy (Hackett Hemwall Technique), platelet-rich plasma (PRP) therapy, and other regenerative medicine techniques.",
+    "since": 2006,
+    "affiliations": "",
+    "pricing": "Prolotherapy starts at $450 per injection. PRP (platelet-rich plasma) starts at $2,500 per treatment. Traditional insurance does not cover prolotherapy or PRP; some patients have an employer-sponsored Regenexx benefit, so please check your eligibility. Call (317) 819-4949 for pricing on OMT, cranial osteopathy and acupuncture visits.",
+    "payments": "Cash, Credit Cards",
+    "insurance": "Not accepted",
+    "blurb": "Dr. Dan Williams is a board-certified osteopathic physician in Carmel, Indiana, offering osteopathic manipulative treatment (OMT), cranial osteopathy, acupuncture, and regenerative medicine (Regenexx, PRP, prolotherapy) to patients across the greater Indianapolis area.",
+    "long": "Dr. Dan Williams, FAAO is a board-certified osteopathic physician serving northern Indianapolis, Carmel, Zionsville, and Fishers, Indiana. He combines a holistic, whole-body approach with traditional medicine, offering osteopathic manipulative treatment (OMT), cranial osteopathy, medical acupuncture, prolotherapy, PRP (platelet-rich plasma) therapy, and Regenexx regenerative procedures. A former Vice President of Certifying Board Services at the American Osteopathic Association, Dr. Dan treats patients of all ages - from newborns to those in their 90s - focused on treating the root cause of pain rather than just the symptoms, helping patients avoid unnecessary medication and surgery.",
+    "verified": false
   }
 ]

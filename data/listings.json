@@ -4112,5 +4112,40 @@
       "by": "admin",
       "recorded_at": "2026-12-22T16:11:37.985Z"
     }
+  },
+  {
+    "slug": "meredith-alvarado",
+    "name": "Meredith Alvarado",
+    "person": "Meredith Alvarado",
+    "postnominals": "",
+    "logo": "/assets/img/providers/meredith-alvarado.jpg",
+    "categories": [
+      "Coaching"
+    ],
+    "city": "Tucson",
+    "state": "AZ",
+    "zip": "85719",
+    "address": "",
+    "country": "United States",
+    "lat": 32.2228765,
+    "lng": -110.974847,
+    "telehealth": true,
+    "phone": "513-371-1890",
+    "phone_private": true,
+    "email": "hello@decolonizingyourhealth.com",
+    "website": "meredithzalvarado.com",
+    "social": [],
+    "credentials": "Certified Health Coach",
+    "licensure": "No state licensure exists for this discipline",
+    "training": "Bachelor of Science in Applied Health Science",
+    "integrative_training": "",
+    "since": 2013,
+    "affiliations": "",
+    "pricing": "Individual sessions begin at $170. Monthly packages range from $700-$1000 and include asynchronous support through technology tools rather than regular in-person or live sessions.",
+    "payments": "Zelle, Venmo, Credit Cards",
+    "insurance": "Not accepted",
+    "blurb": "I work with women who are tired of putting themselves last and want to feel healthier and better in their day to day lives, but aren’t sure what needs to change. Together we figure out what’s really getting in the way of feeling healthy and well, and create realistic changes that fit your life.",
+    "long": "I utilize a holistic approach to support my clients that focuses on both the spiritual and physical aspects of well-being and recognizes their interconnection. Research has shown that emotional health significantly impacts physical well-being, something that was already known within traditional, pre-colonial healing traditions and practices. However, this crucial element is often missing in today’s contemporary health and wellness systems. We might consider:\r\n\r\n*Removing the external voices and embracing the internal ones\r\n*Following your inner guidance and rejecting the pressures of society\r\n*Paying attention to how you feel instead of focusing on what others say that you \"should\" be doing\r\n\r\nI approach my client support through three areas: Environment, Movement, and Lifestyle. Together we work to assess where you are currently and develop a plan to help move you forward to where you want to be.",
+    "verified": false
   }
 ]

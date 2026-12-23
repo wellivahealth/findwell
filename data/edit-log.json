@@ -265,5 +265,17 @@
     "email": "",
     "recheck": false,
     "by": "practitioner"
+  },
+  {
+    "slug": "common-roots-acupuncture",
+    "name": "Common Roots Acupuncture",
+    "at": "2026-12-23T19:57:48.353Z",
+    "changed": [
+      "postnominals"
+    ],
+    "added": [],
+    "email": "",
+    "recheck": false,
+    "by": "staff"
   }
 ]

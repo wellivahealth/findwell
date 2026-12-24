@@ -4185,6 +4185,13 @@
     "insurance": "Accepted — verify your plan with the practice",
     "blurb": "Vitality Health Regeneration is an integrated practice offering extraordinary chiropractic care as well as personalized treatments, including regenerative therapy, IV infusions, and minimally invasive procedures to support pain relief, mobility, tissue repair, and overall health.",
     "long": "Vitality Health Regeneration is a regenerative medicine and wellness clinic in Thayne, Wyoming, focused on helping people reduce pain, improve mobility, recover from chronic conditions, and enjoy a healthier, more active life.\r\nIn addition to experienced, excellent to Chiropractic  treatment, the clinic offers personalized regenerative therapies, including Regenerative-related treatments, IV infusions, and other minimally invasive procedures. Its approach goes beyond symptom management by emphasizing thorough assessments, identifying underlying health concerns, and developing individualized treatment plans. They also encourage lifestyle improvements to support long-term health and overall well-being.\r\nIn a nutshell: Vitality is about helping people find relief, restore function, improve their health, and get back to living life through personalized regenerative care.",
-    "verified": false
+    "verified": false,
+    "verification": {
+      "what": "685",
+      "source": "Wyoming Board of Chiropractic Examiners",
+      "date": "24 Dec 2026",
+      "by": "admin",
+      "recorded_at": "2026-12-24T20:07:55.402Z"
+    }
   }
 ]

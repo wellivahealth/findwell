@@ -277,5 +277,25 @@
     "email": "",
     "recheck": false,
     "by": "staff"
+  },
+  {
+    "slug": "love-light-palms",
+    "name": "Love & Light Palms",
+    "at": "2026-12-27T22:24:18.168Z",
+    "changed": [
+      "postnominals",
+      "blurb",
+      "long",
+      "pricing",
+      "phone",
+      "phone_private",
+      "credentials",
+      "training",
+      "logo"
+    ],
+    "added": [],
+    "email": "",
+    "recheck": false,
+    "by": "practitioner"
   }
 ]

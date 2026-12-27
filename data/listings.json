@@ -4237,5 +4237,43 @@
       "by": "admin",
       "recorded_at": "2026-12-27T20:15:13.371Z"
     }
+  },
+  {
+    "slug": "a-thousand-paths-ifs-life-coaching",
+    "name": "A Thousand Paths IFS Life Coaching",
+    "person": "Melissa Sandfort",
+    "postnominals": "IFSCP",
+    "logo": "/assets/img/providers/a-thousand-paths-ifs-life-coaching.jpg",
+    "categories": [
+      "Coaching"
+    ],
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60625",
+    "address": "",
+    "country": "United States",
+    "lat": 41.8755616,
+    "lng": -87.6244212,
+    "telehealth": true,
+    "phone": "(847) 804-3200",
+    "phone_private": false,
+    "email": "melissalifecoach@gmail.com",
+    "website": "https://athousandpaths.com",
+    "social": [
+      "https://linkedin.com/in/melissasandfort",
+      "https://youtube.com/@radicalifs"
+    ],
+    "credentials": "IFS Certified Practitioner (IFSCP) since 2010, the first year they offered certification",
+    "licensure": "No state licensure exists for this discipline",
+    "training": "Over 2,400 hours of IFS training, over 1,000 of them with IFS founder Richard Schwartz\r\nIFS Level 3 training, completed 13 times\r\nGraduate of the Coaches Training Institute (now the Co-Active Training Institute) and the Center For Right Relationship",
+    "integrative_training": "",
+    "since": 2010,
+    "affiliations": "",
+    "pricing": "Because my availability is so limited, I have tiered rates. As one tier fills, the next opens. Because this shifts, I let people know my currently available tier during our initial Zoom conversation.",
+    "payments": "Cash, Credit Cards, Paypal, Venmo, Zelle",
+    "insurance": "Not accepted",
+    "blurb": "I have done more IFS on myself than almost anyone in the world. A coach can only take someone as far as they've gone themselves. I offer 1:1 and couples IFS sessions in Chicago and on Zoom.",
+    "long": "I live what I coach: over 2,400 hours of IFS training, over 1,000 of them with IFS founder Richard Schwartz, and over 8,800 hours of personal practice.\r\n\r\nI'm an IFS teacher. IFS coaches and therapists come to me for their own inner work.\r\n\r\nIFS is gentle. There is no harsh breaking down of anyone's defenses. After 24 years, IFS is still the most powerful method for personal growth I have ever found. I use it because it works.\r\n\r\nWatch me work: https://radicalifs.com/videos\r\n\r\nFor a truly no-pressure, honest discussion of the kind of coaching I offer, I invite you to give me a call.\r\n\r\nSchedule a Free Conversation: https://tidycal.com/melissalifecoach/consultation",
+    "verified": false
   }
 ]

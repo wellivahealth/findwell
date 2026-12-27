@@ -4282,5 +4282,40 @@
       "by": "admin",
       "recorded_at": "2026-12-27T20:20:09.566Z"
     }
+  },
+  {
+    "slug": "move-better-massage-therapy-llc",
+    "name": "Move Better Massage Therapy LLC",
+    "person": "Christopher Brunett",
+    "postnominals": "LMT, CCT",
+    "logo": null,
+    "categories": [
+      "Massage"
+    ],
+    "city": "Kettering",
+    "state": "OH",
+    "zip": "45429",
+    "address": "28 E Rahn Rd, Kettering, OH 45429",
+    "country": "United States",
+    "lat": 39.668957359653,
+    "lng": -84.161296760853,
+    "telehealth": false,
+    "phone": "937-915-6858",
+    "phone_private": false,
+    "email": "christopherbrunett@gmail.com",
+    "website": "https://movebettermassagetherapy.com/",
+    "social": [],
+    "credentials": "Licensed Massage Therapist (Ohio); American Massage Therapy Association (AMTA) member; Certified Cupping Therapist (CCT).",
+    "licensure": "Ohio 33.025275",
+    "training": "Dayton School of Medical Massage, massage therapy training completed in 2020. Ohio massage therapy license first issued December 17, 2020.",
+    "integrative_training": "",
+    "since": 2020,
+    "affiliations": "",
+    "pricing": "Self-pay. Pricing varies by session duration and therapist tier; a regular 60-minute session is $120. Please see our Vagaro booking page for current rates, available sessions, and provider selection: https://www.vagaro.com/movebettermassagetherapyllc/services.",
+    "payments": "Cash, Credit Cards, Debit Cards",
+    "insurance": "Not accepted",
+    "blurb": "Move Better Massage Therapy LLC is a sports and medical massage clinic in Kettering, Ohio, serving athletes and active adults throughout the Dayton area. We offer sports massage, deep tissue, cupping, IASTM (muscle scraping) and assisted stretching by appointment.",
+    "long": "As the owner of Move Better Massage Therapy LLC, I work with athletes, active adults and people whose daily activities place demands on their bodies. Sessions are tailored to individual goals and preferences, with a focus on movement, recovery and mobility. Our Kettering clinic offers sports and medical massage, deep tissue massage, cupping, IASTM (muscle scraping) and assisted stretching. We are open seven days a week by appointment. Visit our official website to learn more about our team and services, and book through Vagaro: https://www.vagaro.com/movebettermassagetherapyllc/services. Built for Athletes, Made for Everyone.",
+    "verified": false
   }
 ]

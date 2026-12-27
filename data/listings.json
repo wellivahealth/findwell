@@ -4316,6 +4316,13 @@
     "insurance": "Not accepted",
     "blurb": "Move Better Massage Therapy LLC is a sports and medical massage clinic in Kettering, Ohio, serving athletes and active adults throughout the Dayton area. We offer sports massage, deep tissue, cupping, IASTM (muscle scraping) and assisted stretching by appointment.",
     "long": "As the owner of Move Better Massage Therapy LLC, I work with athletes, active adults and people whose daily activities place demands on their bodies. Sessions are tailored to individual goals and preferences, with a focus on movement, recovery and mobility. Our Kettering clinic offers sports and medical massage, deep tissue massage, cupping, IASTM (muscle scraping) and assisted stretching. We are open seven days a week by appointment. Visit our official website to learn more about our team and services, and book through Vagaro: https://www.vagaro.com/movebettermassagetherapyllc/services. Built for Athletes, Made for Everyone.",
-    "verified": false
+    "verified": false,
+    "verification": {
+      "what": "Ohio 33.025275",
+      "source": "Ohio Professional Licensure",
+      "date": "27 Dec 2026",
+      "by": "admin",
+      "recorded_at": "2026-12-27T22:53:16.485Z"
+    }
   }
 ]

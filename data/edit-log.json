@@ -297,5 +297,17 @@
     "email": "",
     "recheck": false,
     "by": "practitioner"
+  },
+  {
+    "slug": "de-la-garza-richard",
+    "name": "De La Garza Richard",
+    "at": "2026-12-28T20:30:59.930Z",
+    "changed": [
+      "email"
+    ],
+    "added": [],
+    "email": "",
+    "recheck": false,
+    "by": "staff"
   }
 ]

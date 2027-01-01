@@ -4324,5 +4324,40 @@
       "by": "admin",
       "recorded_at": "2026-12-27T22:53:16.485Z"
     }
+  },
+  {
+    "slug": "autumn-body-therapy",
+    "name": "Autumn Body Therapy",
+    "person": "Ryan Autumn Herbstsomer",
+    "postnominals": "LMT (AZ), BA",
+    "logo": "/assets/img/providers/autumn-body-therapy.jpg",
+    "categories": [
+      "Bodywork"
+    ],
+    "city": "San Diego",
+    "state": "CA",
+    "zip": "92107",
+    "address": "",
+    "country": "United States",
+    "lat": 32.7157062,
+    "lng": -117.1638284,
+    "telehealth": true,
+    "phone": "4434871084",
+    "phone_private": true,
+    "email": "ryan@ryanautumn.com",
+    "website": "https://www.ryanautumn.com",
+    "social": [],
+    "credentials": "Somatic Experiencing International practitioner directory; student in ongoing professional training, not yet SEP. Reiki II.",
+    "licensure": "Arizona Board of Massage Therapy, MT501108 (massage therapy)",
+    "training": "Arizona School of Medical Massage & Wellness; BA in Counseling Psychology (mental health specialization), Southern New Hampshire University; Somatic Experiencing International professional training (ongoing).",
+    "integrative_training": "",
+    "since": 2022,
+    "affiliations": "",
+    "pricing": "60-minute session $125; 90-minute session $165. Four-session packages: $440 (60 min) or $595 (90 min).",
+    "payments": "Cash, Venmo, Zelle",
+    "insurance": "Not accepted",
+    "blurb": "I offer online somatic therapy from San Diego, supporting people experiencing persistent tension, stress, anxiety, emotional overwhelm and disconnection from their bodies. Sessions bring together awareness of physical sensations, movement, breath and reflective dialogue.",
+    "long": "I am Ryan Autumn Herbstsomer, a somatic practitioner based in San Diego, California, offering online sessions. My background includes therapeutic massage, a degree in counseling psychology and ongoing professional training in Somatic Experiencing. I work with people who want to feel more at ease in their bodies and change their relationship with persistent stress, tension and difficult experiences. Sessions are collaborative and paced to the individual, combining body awareness, movement, breath and reflective dialogue. Online sessions are 60 or 90 minutes. Visit my website to learn about the process or schedule a discovery call.",
+    "verified": false
   }
 ]
